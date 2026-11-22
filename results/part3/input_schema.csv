@@ -1,0 +1,15 @@
+column,dtype,missing_rows
+measurementpoint,int32,0
+timestamp_local,datetime64[us],0
+vehicle_count,float32,0
+segment_name,string,38530
+model_eligible,boolean,0
+temperature_2m,float64,0
+relative_humidity_2m,float64,0
+precipitation,float64,0
+rain,float64,0
+snowfall,float64,0
+snow_depth,float64,0
+cloud_cover,float64,0
+wind_speed_10m,float64,0
+weather_code,Int16,0

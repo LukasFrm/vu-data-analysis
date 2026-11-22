@@ -1,0 +1,888 @@
+measurementpoint,timestamp_local,segment_name,vehicle_count,upper_count_threshold,model_eligible
+3,2026-08-23 14:00:00,Žvejų g. link Kalvarijų g.,1395.0,1020.82556,True
+10,2026-06-01 13:00:00,Vilniaus g. link A. Goštauto g.,1102.0,1000.0,True
+10,2026-06-01 14:00:00,Vilniaus g. link A. Goštauto g.,1009.0,1000.0,True
+10,2026-06-01 15:00:00,Vilniaus g. link A. Goštauto g.,1017.0,1000.0,True
+10,2026-06-10 14:00:00,Vilniaus g. link A. Goštauto g.,1081.0,1000.0,True
+10,2026-06-26 13:00:00,Vilniaus g. link A. Goštauto g.,1037.0,1000.0,True
+10,2026-06-27 11:00:00,Vilniaus g. link A. Goštauto g.,1060.0,1000.0,True
+14,2025-09-15 05:00:00,A. Goštauto g. nuo Kalvarijų g.,2400.0,1000.0,True
+14,2025-09-15 06:00:00,A. Goštauto g. nuo Kalvarijų g.,1682.0,1680.2075,True
+16,2025-09-03 11:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1071.0,1000.0,True
+16,2025-09-03 15:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1185.0,1000.0,True
+16,2025-09-04 11:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1365.0,1000.0,True
+16,2025-09-05 03:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1047.0,1000.0,True
+16,2025-09-08 13:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1009.0,1000.0,True
+16,2025-09-08 15:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1021.0,1000.0,True
+16,2025-09-15 02:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1285.0,1000.0,True
+16,2025-09-16 03:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1616.0,1000.0,True
+16,2025-09-22 04:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1306.0,1000.0,True
+16,2025-09-24 04:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,2040.0,1000.0,True
+16,2025-10-06 04:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1400.0,1000.0,True
+16,2025-10-07 13:00:00,nuo A. Goštauto g. iki A. Vienuolio g.,1146.0,1000.0,True
+41,2026-06-21 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1505.0,1137.213,True
+41,2026-06-21 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1518.0,1277.422,True
+41,2026-06-21 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1524.0,1453.755,True
+41,2026-06-21 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1576.0,1342.0293,True
+41,2026-06-23 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1351.0,1277.422,True
+41,2026-06-26 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1556.0,1137.213,True
+41,2026-06-26 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1324.0,1277.422,True
+41,2026-06-26 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1476.0,1342.0293,True
+41,2026-06-27 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1668.0,1137.213,True
+41,2026-06-27 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1591.0,1277.422,True
+41,2026-06-27 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1618.0,1453.755,True
+41,2026-06-27 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1595.0,1342.0293,True
+41,2026-06-28 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1543.0,1137.213,True
+41,2026-06-28 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1540.0,1277.422,True
+41,2026-06-28 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1533.0,1453.755,True
+41,2026-06-28 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1524.0,1342.0293,True
+41,2026-06-29 10:00:00,Pamėnkalnio g. link V. Kudirkos g.,1591.0,1538.7892,True
+41,2026-06-29 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1570.0,1137.213,True
+41,2026-06-29 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1576.0,1277.422,True
+41,2026-06-29 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1503.0,1453.755,True
+41,2026-06-29 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1541.0,1342.0293,True
+41,2026-06-30 10:00:00,Pamėnkalnio g. link V. Kudirkos g.,1660.0,1538.7892,True
+41,2026-06-30 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1700.0,1137.213,True
+41,2026-06-30 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1625.0,1277.422,True
+41,2026-06-30 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1604.0,1453.755,True
+41,2026-06-30 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1602.0,1342.0293,True
+41,2026-07-01 10:00:00,Pamėnkalnio g. link V. Kudirkos g.,1830.0,1538.7892,True
+41,2026-07-01 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1788.0,1137.213,True
+41,2026-07-01 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1613.0,1277.422,True
+41,2026-07-01 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1693.0,1453.755,True
+41,2026-07-01 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1516.0,1342.0293,True
+41,2026-07-16 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1492.0,1137.213,True
+41,2026-07-16 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1556.0,1342.0293,True
+41,2026-07-17 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1172.0,1137.213,True
+41,2026-07-17 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1571.0,1277.422,True
+41,2026-07-17 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1559.0,1453.755,True
+41,2026-07-31 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1476.0,1453.755,True
+41,2026-07-31 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1600.0,1342.0293,True
+41,2026-08-03 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1502.0,1342.0293,True
+41,2026-08-04 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1593.0,1342.0293,True
+41,2026-08-05 10:00:00,Pamėnkalnio g. link V. Kudirkos g.,1696.0,1538.7892,True
+41,2026-08-05 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1773.0,1137.213,True
+41,2026-08-05 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1740.0,1277.422,True
+41,2026-08-05 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1822.0,1453.755,True
+41,2026-08-05 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1679.0,1342.0293,True
+41,2026-08-06 10:00:00,Pamėnkalnio g. link V. Kudirkos g.,1761.0,1538.7892,True
+41,2026-08-06 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1484.0,1137.213,True
+41,2026-08-06 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1514.0,1277.422,True
+41,2026-08-06 13:00:00,Pamėnkalnio g. link V. Kudirkos g.,1629.0,1453.755,True
+41,2026-08-06 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1647.0,1342.0293,True
+41,2026-08-07 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1394.0,1137.213,True
+41,2026-08-10 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1160.0,1137.213,True
+41,2026-08-14 11:00:00,Pamėnkalnio g. link V. Kudirkos g.,1293.0,1137.213,True
+41,2026-08-15 12:00:00,Pamėnkalnio g. link V. Kudirkos g.,1665.0,1277.422,True
+41,2026-08-15 14:00:00,Pamėnkalnio g. link V. Kudirkos g.,1756.0,1342.0293,True
+53,2026-06-07 10:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,1629.0,1592.6453,True
+53,2026-06-20 10:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,1624.0,1592.6453,True
+53,2026-06-21 10:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,2359.0,1592.6453,True
+53,2026-06-21 11:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,2323.0,1622.7146,True
+53,2026-06-26 10:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,1962.0,1592.6453,True
+53,2026-06-26 11:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,2178.0,1622.7146,True
+53,2026-06-27 10:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,2001.0,1592.6453,True
+53,2026-06-27 11:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,1975.0,1622.7146,True
+53,2026-06-28 10:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,2727.0,1592.6453,True
+53,2026-06-28 11:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,2806.0,1622.7146,True
+53,2026-06-28 12:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,1845.0,1796.6217,True
+53,2026-06-29 11:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,1975.0,1622.7146,True
+53,2026-06-30 10:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,1754.0,1592.6453,True
+53,2026-06-30 11:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,2443.0,1622.7146,True
+53,2026-07-01 11:00:00,J. Basanavičiaus g. nuo Vytenio g. iki Švitrigailos g.,1671.0,1622.7146,True
+73,2025-12-23 12:00:00,Kauno g. nuo Algirdo g. iki Švitrigailos g.,1928.0,1666.7814,True
+76,2026-06-20 19:00:00,Kauno g. nuo Vytenio g. iki Švitrigailos g.,1742.0,1649.3331,True
+76,2026-06-28 19:00:00,Kauno g. nuo Vytenio g. iki Švitrigailos g.,1951.0,1649.3331,True
+76,2026-06-28 20:00:00,Kauno g. nuo Vytenio g. iki Švitrigailos g.,1690.0,1266.3197,True
+91,2026-04-01 19:00:00,Dariaus ir Girėno g. nuo Brolių g. iki Šaltkalvių g.,2419.0,2153.882,True
+94,2026-04-01 19:00:00,Dariaus ir Girėno g. nuo Eišiškių pl. iki Kapsų g.,2419.0,2057.2974,True
+159,2026-09-25 10:00:00,Žirmūnų g. link Kareivių g. (iš centro),1222.0,1201.1519,True
+214,2025-10-12 14:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,2742.0,2480.8418,True
+214,2025-10-12 15:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3494.0,2754.5134,True
+214,2025-10-13 13:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,2209.0,1913.471,True
+214,2025-10-14 10:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3108.0,2717.369,True
+214,2025-10-14 11:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3259.0,2137.6736,True
+214,2025-10-14 12:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3489.0,2292.0322,True
+214,2025-10-14 13:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3784.0,1913.471,True
+214,2025-10-14 14:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3463.0,2480.8418,True
+214,2025-10-14 15:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3373.0,2754.5134,True
+214,2025-10-15 11:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,2531.0,2137.6736,True
+214,2025-10-15 12:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3284.0,2292.0322,True
+214,2025-10-15 13:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3038.0,1913.471,True
+214,2025-10-19 10:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,2884.0,2717.369,True
+214,2025-10-19 11:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,2766.0,2137.6736,True
+214,2025-10-19 13:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,2613.0,1913.471,True
+214,2025-10-19 14:00:00,Arsenalo g. nuo K. Škirpos al. iki T. Vrublevskio g.,3070.0,2480.8418,True
+222,2025-09-02 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1907.0,1436.4707,True
+222,2025-09-02 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1893.0,1696.7181,True
+222,2025-09-03 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1950.0,1436.4707,True
+222,2025-09-03 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1814.0,1696.7181,True
+222,2025-09-05 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1911.0,1436.4707,True
+222,2025-09-05 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1897.0,1696.7181,True
+222,2025-09-07 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1841.0,1436.4707,True
+222,2025-09-08 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1581.0,1436.4707,True
+222,2025-09-08 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2021.0,1696.7181,True
+222,2025-09-10 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2074.0,1696.7181,True
+222,2025-09-11 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2041.0,1696.7181,True
+222,2025-09-21 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1965.0,1696.7181,True
+222,2026-07-01 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1995.0,1436.4707,True
+222,2026-07-02 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1876.0,1000.0,True
+222,2026-07-10 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1371.0,1000.0,True
+222,2026-07-13 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1718.0,1436.4707,True
+222,2026-07-13 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1949.0,1696.7181,True
+222,2026-07-14 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1904.0,1814.3024,True
+222,2026-07-14 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1896.0,1000.0,True
+222,2026-07-15 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2017.0,1814.3024,True
+222,2026-07-15 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1928.0,1000.0,True
+222,2026-07-16 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2017.0,1436.4707,True
+222,2026-07-16 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2099.0,1696.7181,True
+222,2026-07-16 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1824.0,1814.3024,True
+222,2026-07-16 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2027.0,1000.0,True
+222,2026-07-17 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1995.0,1436.4707,True
+222,2026-07-17 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2027.0,1696.7181,True
+222,2026-07-17 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1911.0,1814.3024,True
+222,2026-07-17 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1922.0,1000.0,True
+222,2026-07-17 21:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1852.0,1607.9476,True
+222,2026-07-18 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2007.0,1436.4707,True
+222,2026-07-18 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2017.0,1696.7181,True
+222,2026-07-18 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2067.0,1814.3024,True
+222,2026-07-18 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1359.0,1000.0,True
+222,2026-07-19 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2164.0,1814.3024,True
+222,2026-07-19 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2100.0,1000.0,True
+222,2026-07-25 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1029.0,1000.0,True
+222,2026-07-26 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1911.0,1436.4707,True
+222,2026-07-26 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1517.0,1000.0,True
+222,2026-07-30 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1833.0,1814.3024,True
+222,2026-07-30 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1594.0,1000.0,True
+222,2026-07-31 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1875.0,1436.4707,True
+222,2026-07-31 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1875.0,1696.7181,True
+222,2026-07-31 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1917.0,1814.3024,True
+222,2026-07-31 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2051.0,1000.0,True
+222,2026-07-31 21:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1772.0,1607.9476,True
+222,2026-08-03 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1956.0,1436.4707,True
+222,2026-08-03 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1989.0,1696.7181,True
+222,2026-08-03 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1213.0,1000.0,True
+222,2026-08-04 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1968.0,1436.4707,True
+222,2026-08-04 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2068.0,1696.7181,True
+222,2026-08-06 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1992.0,1814.3024,True
+222,2026-08-06 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1992.0,1000.0,True
+222,2026-08-07 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1776.0,1436.4707,True
+222,2026-08-07 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1839.0,1696.7181,True
+222,2026-08-09 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1862.0,1436.4707,True
+222,2026-08-09 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1869.0,1696.7181,True
+222,2026-08-10 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2033.0,1436.4707,True
+222,2026-08-10 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1851.0,1696.7181,True
+222,2026-08-10 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1035.0,1000.0,True
+222,2026-08-11 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1438.0,1436.4707,True
+222,2026-08-12 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1636.0,1436.4707,True
+222,2026-08-13 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1913.0,1436.4707,True
+222,2026-08-14 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1940.0,1436.4707,True
+222,2026-08-14 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1881.0,1696.7181,True
+222,2026-08-15 19:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1879.0,1814.3024,True
+222,2026-08-15 20:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1694.0,1000.0,True
+222,2026-08-21 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2005.0,1436.4707,True
+222,2026-08-21 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1842.0,1696.7181,True
+222,2026-08-22 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1588.0,1436.4707,True
+222,2026-08-22 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1742.0,1696.7181,True
+222,2026-08-26 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2018.0,1436.4707,True
+222,2026-08-26 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1863.0,1696.7181,True
+222,2026-08-27 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1981.0,1436.4707,True
+222,2026-08-27 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2037.0,1696.7181,True
+222,2026-08-28 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2001.0,1436.4707,True
+222,2026-08-28 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2040.0,1696.7181,True
+222,2026-08-31 10:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,1901.0,1808.6243,True
+222,2026-08-31 11:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2064.0,1436.4707,True
+222,2026-08-31 12:00:00,Arsenalo g. nuo T. Vrublevskio g. iki K. Škirpos al.,2053.0,1696.7181,True
+223,2025-09-01 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1836.0,1532.0483,True
+223,2025-09-02 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1945.0,1486.6211,True
+223,2025-09-02 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2205.0,1836.8281,True
+223,2025-09-02 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2182.0,1532.0483,True
+223,2025-09-02 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2134.0,1825.8202,True
+223,2025-09-03 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1972.0,1486.6211,True
+223,2025-09-03 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2219.0,1836.8281,True
+223,2025-09-03 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2192.0,1532.0483,True
+223,2025-09-03 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2169.0,1825.8202,True
+223,2025-09-05 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1993.0,1486.6211,True
+223,2025-09-05 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2193.0,1836.8281,True
+223,2025-09-05 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2176.0,1532.0483,True
+223,2025-09-05 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2043.0,1825.8202,True
+223,2025-09-06 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1954.0,1532.0483,True
+223,2025-09-06 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1950.0,1825.8202,True
+223,2025-09-07 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1983.0,1486.6211,True
+223,2025-09-07 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2174.0,1836.8281,True
+223,2025-09-08 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1502.0,1486.6211,True
+223,2025-09-08 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2018.0,1836.8281,True
+223,2025-09-09 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1993.0,1532.0483,True
+223,2025-09-10 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2127.0,1836.8281,True
+223,2025-09-10 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2168.0,1532.0483,True
+223,2025-09-10 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2191.0,1825.8202,True
+223,2025-09-11 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2109.0,1836.8281,True
+223,2025-09-11 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2181.0,1532.0483,True
+223,2025-09-11 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1966.0,1825.8202,True
+223,2025-09-21 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2055.0,1836.8281,True
+223,2025-09-21 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2147.0,1532.0483,True
+223,2025-09-21 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2156.0,1825.8202,True
+223,2026-07-01 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2160.0,1486.6211,True
+223,2026-07-02 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1972.0,1009.44696,True
+223,2026-07-02 21:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1004.0,1000.0,True
+223,2026-07-10 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1377.0,1009.44696,True
+223,2026-07-13 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1741.0,1486.6211,True
+223,2026-07-13 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1961.0,1836.8281,True
+223,2026-07-13 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1722.0,1532.0483,True
+223,2026-07-14 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1956.0,1009.44696,True
+223,2026-07-15 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1976.0,1009.44696,True
+223,2026-07-15 21:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1038.0,1000.0,True
+223,2026-07-16 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2098.0,1486.6211,True
+223,2026-07-16 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2114.0,1836.8281,True
+223,2026-07-16 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1882.0,1532.0483,True
+223,2026-07-16 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2046.0,1009.44696,True
+223,2026-07-16 21:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1469.0,1000.0,True
+223,2026-07-17 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2141.0,1486.6211,True
+223,2026-07-17 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2183.0,1836.8281,True
+223,2026-07-17 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2061.0,1532.0483,True
+223,2026-07-17 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1880.0,1825.8202,True
+223,2026-07-17 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2182.0,1009.44696,True
+223,2026-07-17 21:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1847.0,1000.0,True
+223,2026-07-18 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2130.0,1486.6211,True
+223,2026-07-18 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2167.0,1836.8281,True
+223,2026-07-18 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2039.0,1532.0483,True
+223,2026-07-18 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1947.0,1825.8202,True
+223,2026-07-18 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1334.0,1009.44696,True
+223,2026-07-19 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2175.0,1009.44696,True
+223,2026-07-19 21:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1426.0,1000.0,True
+223,2026-07-25 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1025.0,1009.44696,True
+223,2026-07-26 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1970.0,1486.6211,True
+223,2026-07-26 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1578.0,1532.0483,True
+223,2026-07-26 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1467.0,1009.44696,True
+223,2026-07-30 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1584.0,1009.44696,True
+223,2026-07-31 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2160.0,1486.6211,True
+223,2026-07-31 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2220.0,1836.8281,True
+223,2026-07-31 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2190.0,1532.0483,True
+223,2026-07-31 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2117.0,1825.8202,True
+223,2026-07-31 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2138.0,1009.44696,True
+223,2026-07-31 21:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1765.0,1000.0,True
+223,2026-07-31 22:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1104.0,1000.0,True
+223,2026-08-03 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2143.0,1486.6211,True
+223,2026-08-03 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2114.0,1836.8281,True
+223,2026-08-03 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1219.0,1009.44696,True
+223,2026-08-04 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2144.0,1486.6211,True
+223,2026-08-04 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2138.0,1836.8281,True
+223,2026-08-04 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1942.0,1532.0483,True
+223,2026-08-04 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1874.0,1825.8202,True
+223,2026-08-06 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2022.0,1009.44696,True
+223,2026-08-06 21:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1235.0,1000.0,True
+223,2026-08-07 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1848.0,1486.6211,True
+223,2026-08-07 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1868.0,1836.8281,True
+223,2026-08-09 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1967.0,1486.6211,True
+223,2026-08-09 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1931.0,1836.8281,True
+223,2026-08-10 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2070.0,1486.6211,True
+223,2026-08-10 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1907.0,1836.8281,True
+223,2026-08-10 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1622.0,1532.0483,True
+223,2026-08-12 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1683.0,1486.6211,True
+223,2026-08-13 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2017.0,1486.6211,True
+223,2026-08-14 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2097.0,1486.6211,True
+223,2026-08-14 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1979.0,1836.8281,True
+223,2026-08-14 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1620.0,1532.0483,True
+223,2026-08-15 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1561.0,1532.0483,True
+223,2026-08-15 20:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1702.0,1009.44696,True
+223,2026-08-16 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1696.0,1532.0483,True
+223,2026-08-21 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2111.0,1486.6211,True
+223,2026-08-21 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1929.0,1836.8281,True
+223,2026-08-21 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1620.0,1532.0483,True
+223,2026-08-22 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1617.0,1486.6211,True
+223,2026-08-23 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2588.0,1825.8202,True
+223,2026-08-26 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2056.0,1486.6211,True
+223,2026-08-26 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1921.0,1836.8281,True
+223,2026-08-27 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2157.0,1486.6211,True
+223,2026-08-27 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2196.0,1836.8281,True
+223,2026-08-27 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1836.0,1532.0483,True
+223,2026-08-28 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2121.0,1486.6211,True
+223,2026-08-28 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2105.0,1836.8281,True
+223,2026-08-28 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1799.0,1532.0483,True
+223,2026-08-31 11:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2173.0,1486.6211,True
+223,2026-08-31 12:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2179.0,1836.8281,True
+223,2026-08-31 13:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,2066.0,1532.0483,True
+223,2026-08-31 14:00:00,T. Kosciuškos g. nuo Sluškų g. iki K. Škirpos al.,1877.0,1825.8202,True
+225,2026-08-23 14:00:00,T. Kosciuškos g. nuo S. Vainiūno g. iki Sluškų g.,2440.0,1206.4844,True
+244,2025-09-02 05:00:00,Šilo g. nuo Smėlio g. iki Antakalnio g.,1736.0,1000.0,True
+244,2026-09-23 15:00:00,Šilo g. nuo Smėlio g. iki Antakalnio g.,2382.0,1851.5223,True
+250,2025-10-10 08:00:00,Minties g. link Žirmūnų g.,1202.0,1112.2877,True
+276,2026-06-08 19:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,2609.0,1335.1714,True
+276,2026-06-08 20:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,1936.0,1063.4839,True
+276,2026-06-10 14:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,2770.0,1769.0999,True
+276,2026-06-10 18:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,2641.0,2379.2402,True
+276,2026-06-10 19:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,2089.0,1335.1714,True
+276,2026-06-10 20:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,1824.0,1063.4839,True
+276,2026-06-12 12:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,2390.0,1560.156,True
+276,2026-06-12 13:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,2991.0,1673.5325,True
+276,2026-06-12 14:00:00,Rinktinės g. nuo Olimpiečių g. iki A. Juozapavičiaus g.,3084.0,1769.0999,True
+277,2026-06-11 01:00:00,A. Juozapavičiaus g. link Rinktinės g.,1564.0,1000.0,True
+277,2026-06-11 09:00:00,A. Juozapavičiaus g. link Rinktinės g.,2180.0,1964.0546,True
+291,2026-06-28 10:00:00,Antakalnio g. (iš centro),2073.0,1706.7258,True
+291,2026-06-28 11:00:00,Antakalnio g. (iš centro),1576.0,1429.2008,True
+291,2026-06-29 11:00:00,Antakalnio g. (iš centro),1602.0,1429.2008,True
+291,2026-06-29 12:00:00,Antakalnio g. (iš centro),1590.0,1412.1449,True
+291,2026-06-29 13:00:00,Antakalnio g. (iš centro),1437.0,1395.7432,True
+291,2026-06-30 10:00:00,Antakalnio g. (iš centro),1764.0,1706.7258,True
+292,2026-06-28 10:00:00,Antakalnio g. nuo Šilo g.,2022.0,1607.2864,True
+292,2026-06-28 11:00:00,Antakalnio g. nuo Šilo g.,1566.0,1417.082,True
+292,2026-06-29 11:00:00,Antakalnio g. nuo Šilo g.,1547.0,1417.082,True
+292,2026-06-30 10:00:00,Antakalnio g. nuo Šilo g.,1727.0,1607.2864,True
+292,2026-07-01 10:00:00,Antakalnio g. nuo Šilo g.,1707.0,1607.2864,True
+314,2026-06-20 19:00:00,V. Pietario g. link Savanorių pr.,2215.0,2139.5232,True
+314,2026-06-28 19:00:00,V. Pietario g. link Savanorių pr.,2935.0,2139.5232,True
+314,2026-06-28 20:00:00,V. Pietario g. link Savanorių pr.,1849.0,1546.0922,True
+314,2026-06-29 19:00:00,V. Pietario g. link Savanorių pr.,2328.0,2139.5232,True
+326,2026-06-28 10:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),1848.0,1377.7451,True
+326,2026-06-28 11:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),2331.0,1477.1777,True
+326,2026-06-28 12:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),2302.0,1532.2179,True
+326,2026-06-28 13:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),2363.0,1743.8405,True
+326,2026-06-28 14:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),2232.0,2037.3676,True
+326,2026-06-29 11:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),1686.0,1477.1777,True
+326,2026-06-29 12:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),1903.0,1532.2179,True
+326,2026-06-29 13:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),1838.0,1743.8405,True
+326,2026-06-30 12:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),1600.0,1532.2179,True
+326,2026-07-01 12:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),1632.0,1532.2179,True
+326,2026-08-05 11:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),1549.0,1477.1777,True
+326,2026-08-05 12:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),1988.0,1532.2179,True
+326,2026-08-05 13:00:00,Savanorių pr. link Gerosios Vilties g. (iš centro),2004.0,1743.8405,True
+339,2025-09-21 20:00:00,Savanorių pr. link Vilkpėdės g.,1576.0,1497.0116,True
+339,2026-07-19 20:00:00,Savanorių pr. link Vilkpėdės g.,1683.0,1497.0116,True
+339,2026-07-19 21:00:00,Savanorių pr. link Vilkpėdės g.,1211.0,1000.0,True
+339,2026-07-26 20:00:00,Savanorių pr. link Vilkpėdės g.,1834.0,1497.0116,True
+339,2026-07-26 21:00:00,Savanorių pr. link Vilkpėdės g.,1379.0,1000.0,True
+339,2026-08-02 20:00:00,Savanorių pr. link Vilkpėdės g.,1709.0,1497.0116,True
+339,2026-08-09 20:00:00,Savanorių pr. link Vilkpėdės g.,1724.0,1497.0116,True
+339,2026-08-09 21:00:00,Savanorių pr. link Vilkpėdės g.,1086.0,1000.0,True
+339,2026-08-16 20:00:00,Savanorių pr. link Vilkpėdės g.,1529.0,1497.0116,True
+339,2026-08-16 21:00:00,Savanorių pr. link Vilkpėdės g.,1001.0,1000.0,True
+339,2026-08-30 20:00:00,Savanorių pr. link Vilkpėdės g.,1661.0,1497.0116,True
+339,2026-09-19 21:00:00,Savanorių pr. link Vilkpėdės g.,1161.0,1000.0,True
+345,2026-07-19 20:00:00,Savanorių pr. nuo Liepsnos g. iki Naujoji Riovonių g.,1431.0,1036.7294,True
+345,2026-07-26 20:00:00,Savanorių pr. nuo Liepsnos g. iki Naujoji Riovonių g.,1319.0,1036.7294,True
+345,2026-08-02 20:00:00,Savanorių pr. nuo Liepsnos g. iki Naujoji Riovonių g.,1211.0,1036.7294,True
+345,2026-08-09 20:00:00,Savanorių pr. nuo Liepsnos g. iki Naujoji Riovonių g.,1076.0,1036.7294,True
+345,2026-08-26 20:00:00,Savanorių pr. nuo Liepsnos g. iki Naujoji Riovonių g.,1044.0,1036.7294,True
+349,2026-07-16 19:00:00,Nemenčinės pl. link Antakalnio g.,1050.0,1034.0228,True
+349,2026-07-16 20:00:00,Nemenčinės pl. link Antakalnio g.,1192.0,1000.0,True
+357,2026-07-19 20:00:00,Savanorių pr. nuo Vaduvos g.,1607.0,1232.4365,True
+357,2026-07-19 21:00:00,Savanorių pr. nuo Vaduvos g.,1238.0,1000.0,True
+357,2026-07-26 20:00:00,Savanorių pr. nuo Vaduvos g.,1720.0,1232.4365,True
+357,2026-07-26 21:00:00,Savanorių pr. nuo Vaduvos g.,1372.0,1000.0,True
+357,2026-08-02 20:00:00,Savanorių pr. nuo Vaduvos g.,1667.0,1232.4365,True
+357,2026-08-09 20:00:00,Savanorių pr. nuo Vaduvos g.,1650.0,1232.4365,True
+357,2026-08-09 21:00:00,Savanorių pr. nuo Vaduvos g.,1010.0,1000.0,True
+357,2026-08-16 20:00:00,Savanorių pr. nuo Vaduvos g.,1547.0,1232.4365,True
+357,2026-08-30 20:00:00,Savanorių pr. nuo Vaduvos g.,1327.0,1232.4365,True
+360,2026-07-26 21:00:00,Savanorių pr. link Vaduvos g.,1238.0,1194.1428,True
+368,2026-06-29 13:00:00,Pamėnkalnio g. link A. Stulginskio g.,1182.0,1021.03217,True
+375,2026-07-26 05:00:00,Saltoniškių g. nuo Sėlių g. iki T. Narbuto g.,2083.0,1186.8291,True
+411,2026-02-07 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),1008.0,1000.0,True
+411,2026-07-01 10:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),23310.0,3529.6226,False
+411,2026-07-01 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),8100.0,3117.2695,True
+411,2026-07-02 12:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),30219.0,3920.3337,False
+411,2026-07-02 13:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),27017.0,4215.7134,False
+411,2026-07-02 14:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),32980.0,5993.873,False
+411,2026-07-02 15:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),16967.0,6542.698,False
+411,2026-07-02 16:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),20159.0,11304.882,False
+411,2026-07-02 18:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),29691.0,10454.723,False
+411,2026-07-02 19:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),14004.0,6038.08,False
+411,2026-07-02 20:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),12460.0,3107.6433,False
+411,2026-07-02 21:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),12180.0,3220.2666,False
+411,2026-07-02 22:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),23490.0,10229.723,False
+411,2026-07-03 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),32590.0,1000.0,False
+411,2026-07-03 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),30785.0,1079.9966,False
+411,2026-07-03 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),17666.0,4652.8755,False
+411,2026-07-03 08:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),14718.0,11074.624,False
+411,2026-07-03 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),12745.0,5116.974,False
+411,2026-07-03 10:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),29215.0,3529.6226,False
+411,2026-07-03 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),38167.0,3117.2695,False
+411,2026-07-03 12:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),31120.0,3920.3337,False
+411,2026-07-03 13:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),35384.0,4215.7134,False
+411,2026-07-17 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),8528.0,5116.974,True
+411,2026-07-18 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),3227.0,1000.0,True
+411,2026-07-18 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),11209.0,1079.9966,False
+411,2026-07-18 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),20138.0,4652.8755,False
+411,2026-07-18 08:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),21423.0,11074.624,False
+411,2026-07-18 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),8891.0,5116.974,True
+411,2026-07-18 18:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),21829.0,10454.723,False
+411,2026-07-18 19:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),27694.0,6038.08,False
+411,2026-07-19 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),6738.0,1000.0,True
+411,2026-07-19 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),8014.0,1079.9966,True
+411,2026-07-19 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),14747.0,4652.8755,False
+411,2026-07-19 08:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),23525.0,11074.624,False
+411,2026-07-19 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),31267.0,5116.974,False
+411,2026-07-19 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),23795.0,3117.2695,False
+411,2026-07-19 12:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),5145.0,3920.3337,True
+411,2026-07-20 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),9508.0,5116.974,True
+411,2026-07-20 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),13259.0,3117.2695,False
+411,2026-07-21 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),2044.0,1079.9966,True
+411,2026-07-21 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),17380.0,4652.8755,False
+411,2026-07-21 08:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),21127.0,11074.624,False
+411,2026-07-21 10:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),15335.0,3529.6226,False
+411,2026-07-25 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),16917.0,5116.974,False
+411,2026-07-25 10:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),6807.0,3529.6226,True
+411,2026-07-25 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),6020.0,3117.2695,True
+411,2026-07-26 08:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),38213.0,11074.624,False
+411,2026-07-26 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),34405.0,5116.974,False
+411,2026-07-26 10:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),28500.0,3529.6226,False
+411,2026-07-26 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),19614.0,3117.2695,False
+411,2026-07-27 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),4591.0,1079.9966,True
+411,2026-07-27 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),23075.0,4652.8755,False
+411,2026-07-27 08:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),15369.0,11074.624,False
+411,2026-07-27 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),26587.0,5116.974,False
+411,2026-07-27 10:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),32395.0,3529.6226,False
+411,2026-07-27 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),28695.0,3117.2695,False
+411,2026-07-27 12:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),24000.0,3920.3337,False
+411,2026-07-27 13:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),34018.0,4215.7134,False
+411,2026-07-27 14:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),41873.0,5993.873,False
+411,2026-07-27 15:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),41156.0,6542.698,False
+411,2026-07-27 16:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),21774.0,11304.882,False
+411,2026-07-27 17:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),13719.0,12957.117,False
+411,2026-07-28 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),9225.0,1000.0,True
+411,2026-07-29 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),1184.0,1000.0,True
+411,2026-07-29 10:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),20864.0,3529.6226,False
+411,2026-07-29 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),4286.0,3117.2695,True
+411,2026-07-30 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),6558.0,3117.2695,True
+411,2026-07-30 14:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),9436.0,5993.873,True
+411,2026-07-30 15:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),7411.0,6542.698,True
+411,2026-07-31 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),24183.0,4652.8755,False
+411,2026-07-31 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),5797.0,5116.974,True
+411,2026-07-31 10:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),6259.0,3529.6226,True
+411,2026-07-31 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),7913.0,3117.2695,True
+411,2026-07-31 22:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),23879.0,10229.723,False
+411,2026-08-01 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),21135.0,1000.0,False
+411,2026-08-01 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),22535.0,1079.9966,False
+411,2026-08-01 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),32890.0,4652.8755,False
+411,2026-08-01 08:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),28348.0,11074.624,False
+411,2026-08-01 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),6354.0,5116.974,True
+411,2026-08-01 12:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),20932.0,3920.3337,False
+411,2026-08-01 13:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),36307.0,4215.7134,False
+411,2026-08-01 16:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),21562.0,11304.882,False
+411,2026-08-01 17:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),44433.0,12957.117,False
+411,2026-08-01 18:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),44791.0,10454.723,False
+411,2026-08-01 19:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),44519.0,6038.08,False
+411,2026-08-01 21:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),7746.0,3220.2666,True
+411,2026-08-01 22:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),23696.0,10229.723,False
+411,2026-08-06 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),2407.0,1000.0,True
+411,2026-08-06 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),1970.0,1079.9966,True
+411,2026-08-06 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),13238.0,4652.8755,False
+411,2026-08-06 21:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),29674.0,3220.2666,False
+411,2026-08-06 22:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),34408.0,10229.723,False
+411,2026-08-06 23:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),50077.0,45350.41,False
+411,2026-08-07 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),17350.0,1000.0,False
+411,2026-08-07 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),18709.0,1079.9966,False
+411,2026-08-07 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),20027.0,4652.8755,False
+411,2026-08-07 08:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),21802.0,11074.624,False
+411,2026-08-07 09:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),20941.0,5116.974,False
+411,2026-08-07 11:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),14477.0,3117.2695,False
+411,2026-09-24 05:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),3931.0,1000.0,True
+411,2026-09-24 06:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),10664.0,1079.9966,False
+411,2026-09-24 07:00:00,A. Goštauto g. link Gynėjų g. (važiuojant nuo J. Tumo-Vaižganto g.),8252.0,4652.8755,True
+419,2026-01-17 13:00:00,Lukiškių g. link Gynėjų g.,1700.0,1419.408,True
+425,2026-08-25 22:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1753.0,1355.9691,True
+425,2026-08-25 23:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1787.0,1780.7437,True
+425,2026-08-26 03:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1759.0,1000.0,True
+425,2026-08-26 05:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1760.0,1432.8787,True
+425,2026-08-26 06:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1754.0,1624.863,True
+425,2026-08-28 22:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1756.0,1355.9691,True
+425,2026-08-29 03:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1751.0,1000.0,True
+425,2026-08-29 05:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1752.0,1432.8787,True
+425,2026-08-29 06:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1751.0,1624.863,True
+425,2026-09-03 11:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,4950.0,3132.4937,True
+425,2026-09-05 22:00:00,Ozo g. nuo Gelvonų g. iki Ukmergės g.,1753.0,1355.9691,True
+426,2026-09-03 11:00:00,Ukmergės g. link Ozo g.,1800.0,1651.2732,True
+427,2026-08-25 22:00:00,Ozo g. nuo Buivydiškių g. iki Ukmergės g.,1053.0,1000.0,True
+427,2026-08-26 05:00:00,Ozo g. nuo Buivydiškių g. iki Ukmergės g.,1065.0,1000.0,True
+427,2026-08-28 22:00:00,Ozo g. nuo Buivydiškių g. iki Ukmergės g.,1054.0,1000.0,True
+427,2026-08-29 05:00:00,Ozo g. nuo Buivydiškių g. iki Ukmergės g.,1056.0,1000.0,True
+427,2026-09-05 22:00:00,Ozo g. nuo Buivydiškių g. iki Ukmergės g.,1055.0,1000.0,True
+428,2026-09-03 11:00:00,Nuo Ozo g. iki Ukmergės g. (į centrą),1620.0,1000.0,True
+453,2026-01-31 05:00:00,Laisvės pr. nuo Buivydiškių g.,1125.0,1000.0,True
+453,2026-01-31 06:00:00,Laisvės pr. nuo Buivydiškių g.,1266.0,1256.6793,True
+453,2026-02-01 00:00:00,Laisvės pr. nuo Buivydiškių g.,1229.0,1128.6608,True
+453,2026-02-01 05:00:00,Laisvės pr. nuo Buivydiškių g.,1192.0,1000.0,True
+453,2026-02-01 21:00:00,Laisvės pr. nuo Buivydiškių g.,1265.0,1000.0,True
+453,2026-02-01 22:00:00,Laisvės pr. nuo Buivydiškių g.,1161.0,1000.0,True
+453,2026-02-02 00:00:00,Laisvės pr. nuo Buivydiškių g.,1133.0,1128.6608,True
+453,2026-02-02 05:00:00,Laisvės pr. nuo Buivydiškių g.,1184.0,1000.0,True
+453,2026-02-02 06:00:00,Laisvės pr. nuo Buivydiškių g.,1325.0,1256.6793,True
+453,2026-02-02 22:00:00,Laisvės pr. nuo Buivydiškių g.,1286.0,1000.0,True
+461,2026-08-07 06:00:00,Justiniškių g. nuo Šešuolių g. iki Lūžių g.,196605.0,1185.8303,False
+462,2026-08-07 06:00:00,Justiniškių g. nuo Rygos g. iki Lūžių g.,131070.0,2447.6375,False
+463,2026-09-22 07:00:00,Justiniškių g. nuo Lūžių g. iki Rygos g.,1159.0,1000.0,True
+471,2026-07-19 20:00:00,Ukmergės g.,1223.0,1176.7859,True
+471,2026-08-26 20:00:00,Ukmergės g.,1242.0,1176.7859,True
+484,2026-08-29 14:00:00,L. Baliukevičiaus-Dzūko g. link Ateities g.,1069.0,1000.0,True
+501,2026-08-13 21:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,13006.0,1063.4839,False
+501,2026-08-13 22:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,9670.0,1000.0,True
+501,2026-08-13 23:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,4175.0,1000.0,True
+501,2026-08-14 13:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2143.0,1274.2354,True
+501,2026-08-14 21:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1653.0,1063.4839,True
+501,2026-08-15 02:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,8616.0,7437.517,True
+501,2026-08-15 03:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,3089.0,1000.0,True
+501,2026-08-15 04:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1681.0,1000.0,True
+501,2026-08-15 05:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1480.0,1000.0,True
+501,2026-08-15 06:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1336.0,1048.7987,True
+501,2026-08-15 13:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1451.0,1274.2354,True
+501,2026-08-15 16:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2546.0,2438.6506,True
+501,2026-08-16 03:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,3809.0,1000.0,True
+501,2026-08-16 04:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2527.0,1000.0,True
+501,2026-08-26 00:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2777.0,2367.6733,True
+501,2026-08-26 03:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,14464.0,1000.0,False
+501,2026-08-26 04:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,7073.0,1000.0,True
+501,2026-08-26 06:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1556.0,1048.7987,True
+501,2026-08-26 09:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,3390.0,2194.1611,True
+501,2026-08-26 11:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2892.0,1203.4532,True
+501,2026-08-26 13:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,5672.0,1274.2354,True
+501,2026-08-26 20:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,3800.0,1834.1686,True
+501,2026-08-27 11:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1308.0,1203.4532,True
+501,2026-08-27 12:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1581.0,1283.1376,True
+501,2026-08-27 13:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2461.0,1274.2354,True
+501,2026-08-27 20:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1862.0,1834.1686,True
+501,2026-08-27 21:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2229.0,1063.4839,True
+501,2026-08-27 22:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1599.0,1000.0,True
+501,2026-08-27 23:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,3456.0,1000.0,True
+501,2026-08-28 00:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2853.0,2367.6733,True
+501,2026-08-28 02:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,10061.0,7437.517,False
+501,2026-08-28 03:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,4631.0,1000.0,True
+501,2026-08-28 04:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,5618.0,1000.0,True
+501,2026-08-28 12:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1882.0,1283.1376,True
+501,2026-08-28 14:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1671.0,1325.825,True
+501,2026-08-28 15:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1769.0,1738.712,True
+501,2026-08-28 20:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2306.0,1834.1686,True
+501,2026-08-28 21:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1668.0,1063.4839,True
+501,2026-08-28 22:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1479.0,1000.0,True
+501,2026-08-28 23:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,3263.0,1000.0,True
+501,2026-08-29 00:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2396.0,2367.6733,True
+501,2026-08-29 03:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,4447.0,1000.0,True
+501,2026-08-29 04:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,7763.0,1000.0,True
+501,2026-08-29 05:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,10057.0,1000.0,False
+501,2026-08-29 06:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2497.0,1048.7987,True
+501,2026-08-29 08:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2729.0,2716.4578,True
+501,2026-08-29 15:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1842.0,1738.712,True
+501,2026-08-29 20:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1987.0,1834.1686,True
+501,2026-08-29 21:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1569.0,1063.4839,True
+501,2026-08-29 23:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1973.0,1000.0,True
+501,2026-08-30 03:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,6485.0,1000.0,True
+501,2026-08-30 04:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,3467.0,1000.0,True
+501,2026-08-30 14:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2957.0,1325.825,True
+501,2026-08-30 20:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,2111.0,1834.1686,True
+501,2026-08-31 03:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1040.0,1000.0,True
+501,2026-08-31 04:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,5746.0,1000.0,True
+501,2026-08-31 05:00:00,Jeruzalės g. nuo Braškių g. iki Mokyklos g.,1146.0,1000.0,True
+542,2026-08-16 19:00:00,Liepkalnio g. link Gardino g.,1129.0,1000.0,True
+552,2026-07-16 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1046.0,1000.0,True
+552,2026-07-16 19:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1021.0,1000.0,True
+552,2026-07-20 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1110.0,1064.082,True
+552,2026-07-21 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1070.0,1064.082,True
+552,2026-07-21 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1033.0,1000.0,True
+552,2026-07-22 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1135.0,1064.082,True
+552,2026-07-22 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1013.0,1000.0,True
+552,2026-07-27 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1110.0,1064.082,True
+552,2026-07-28 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1082.0,1064.082,True
+552,2026-07-28 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1050.0,1000.0,True
+552,2026-07-30 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1082.0,1064.082,True
+552,2026-07-30 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1032.0,1000.0,True
+552,2026-08-03 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1106.0,1064.082,True
+552,2026-08-04 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1111.0,1064.082,True
+552,2026-08-05 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1130.0,1064.082,True
+552,2026-08-10 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1115.0,1064.082,True
+552,2026-08-11 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1094.0,1064.082,True
+552,2026-08-12 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1084.0,1064.082,True
+552,2026-08-14 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1020.0,1000.0,True
+552,2026-08-17 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1130.0,1064.082,True
+552,2026-08-18 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1109.0,1064.082,True
+552,2026-08-26 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1075.0,1064.082,True
+552,2026-08-27 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1012.0,1000.0,True
+552,2026-08-28 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1008.0,1000.0,True
+552,2026-08-28 19:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1052.0,1000.0,True
+552,2026-08-31 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1138.0,1064.082,True
+552,2026-09-02 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1207.0,1064.082,True
+552,2026-09-02 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1004.0,1000.0,True
+552,2026-09-03 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1126.0,1064.082,True
+552,2026-09-03 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1080.0,1000.0,True
+552,2026-09-03 19:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1015.0,1000.0,True
+552,2026-09-04 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1128.0,1064.082,True
+552,2026-09-04 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1080.0,1000.0,True
+552,2026-09-07 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1166.0,1064.082,True
+552,2026-09-07 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1053.0,1000.0,True
+552,2026-09-08 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1219.0,1064.082,True
+552,2026-09-16 19:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1001.0,1000.0,True
+552,2026-09-17 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1136.0,1064.082,True
+552,2026-09-17 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1041.0,1000.0,True
+552,2026-09-18 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1162.0,1064.082,True
+552,2026-09-18 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1050.0,1000.0,True
+552,2026-09-22 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1129.0,1064.082,True
+552,2026-09-22 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1037.0,1000.0,True
+552,2026-09-23 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1151.0,1064.082,True
+552,2026-09-23 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1037.0,1000.0,True
+552,2026-09-24 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1140.0,1064.082,True
+552,2026-09-24 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1051.0,1000.0,True
+552,2026-09-25 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1159.0,1064.082,True
+552,2026-09-25 09:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1031.0,1000.0,True
+552,2026-09-28 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1198.0,1064.082,True
+552,2026-09-29 07:00:00,Liepkalnio g. link Liepkalnio-Žirnių g. sankryžos (iš centro),1273.0,1064.082,True
+563,2026-08-18 22:00:00,Šiaurės g. nuo Uosių g. iki A. Kojelavičiaus g.,1055.0,1000.0,True
+579,2026-07-03 12:00:00,Paberžės g. link Gelvonų g.,3829.0,1111.922,True
+579,2026-07-06 04:00:00,Paberžės g. link Gelvonų g.,11835.0,2635.4905,False
+579,2026-07-06 05:00:00,Paberžės g. link Gelvonų g.,8045.0,1000.0,True
+579,2026-07-07 10:00:00,Paberžės g. link Gelvonų g.,1436.0,1172.4017,True
+579,2026-07-08 04:00:00,Paberžės g. link Gelvonų g.,12773.0,2635.4905,False
+579,2026-07-08 05:00:00,Paberžės g. link Gelvonų g.,6544.0,1000.0,True
+579,2026-07-09 13:00:00,Paberžės g. link Gelvonų g.,1075.0,1008.6258,True
+579,2026-07-09 21:00:00,Paberžės g. link Gelvonų g.,1050.0,1000.0,True
+579,2026-07-09 23:00:00,Paberžės g. link Gelvonų g.,12620.0,1000.0,False
+579,2026-07-10 00:00:00,Paberžės g. link Gelvonų g.,20296.0,1090.8818,False
+579,2026-07-10 06:00:00,Paberžės g. link Gelvonų g.,6094.0,1000.0,True
+579,2026-07-10 23:00:00,Paberžės g. link Gelvonų g.,5251.0,1000.0,True
+579,2026-07-11 00:00:00,Paberžės g. link Gelvonų g.,2002.0,1090.8818,True
+579,2026-07-11 05:00:00,Paberžės g. link Gelvonų g.,6655.0,1000.0,True
+579,2026-07-12 04:00:00,Paberžės g. link Gelvonų g.,11774.0,2635.4905,False
+579,2026-07-12 05:00:00,Paberžės g. link Gelvonų g.,4624.0,1000.0,True
+579,2026-07-12 23:00:00,Paberžės g. link Gelvonų g.,1566.0,1000.0,True
+579,2026-07-13 00:00:00,Paberžės g. link Gelvonų g.,3950.0,1090.8818,True
+579,2026-07-14 05:00:00,Paberžės g. link Gelvonų g.,9439.0,1000.0,True
+579,2026-07-15 04:00:00,Paberžės g. link Gelvonų g.,7923.0,2635.4905,True
+579,2026-07-15 05:00:00,Paberžės g. link Gelvonų g.,3186.0,1000.0,True
+579,2026-07-16 04:00:00,Paberžės g. link Gelvonų g.,8282.0,2635.4905,True
+579,2026-07-19 06:00:00,Paberžės g. link Gelvonų g.,1555.0,1000.0,True
+579,2026-07-21 04:00:00,Paberžės g. link Gelvonų g.,12549.0,2635.4905,False
+579,2026-07-21 05:00:00,Paberžės g. link Gelvonų g.,2812.0,1000.0,True
+579,2026-07-22 00:00:00,Paberžės g. link Gelvonų g.,9655.0,1090.8818,True
+579,2026-07-25 04:00:00,Paberžės g. link Gelvonų g.,7925.0,2635.4905,True
+579,2026-07-25 05:00:00,Paberžės g. link Gelvonų g.,8696.0,1000.0,True
+579,2026-07-25 06:00:00,Paberžės g. link Gelvonų g.,1232.0,1000.0,True
+579,2026-07-27 23:00:00,Paberžės g. link Gelvonų g.,15681.0,1000.0,False
+579,2026-07-28 00:00:00,Paberžės g. link Gelvonų g.,11122.0,1090.8818,False
+579,2026-08-03 06:00:00,Paberžės g. link Gelvonų g.,4226.0,1000.0,True
+579,2026-08-08 10:00:00,Paberžės g. link Gelvonų g.,1439.0,1172.4017,True
+579,2026-08-08 22:00:00,Paberžės g. link Gelvonų g.,2294.0,1000.0,True
+579,2026-08-09 04:00:00,Paberžės g. link Gelvonų g.,28961.0,2635.4905,False
+579,2026-08-09 05:00:00,Paberžės g. link Gelvonų g.,22569.0,1000.0,False
+579,2026-08-09 06:00:00,Paberžės g. link Gelvonų g.,5415.0,1000.0,True
+579,2026-08-09 23:00:00,Paberžės g. link Gelvonų g.,1166.0,1000.0,True
+579,2026-08-10 04:00:00,Paberžės g. link Gelvonų g.,8957.0,2635.4905,True
+579,2026-08-10 06:00:00,Paberžės g. link Gelvonų g.,6083.0,1000.0,True
+579,2026-08-10 07:00:00,Paberžės g. link Gelvonų g.,2844.0,2502.7905,True
+622,2026-08-11 13:00:00,Laisvės pr. nuo Justiniškių g. link Karoliniškių,1086.0,1000.0,True
+623,2026-07-14 16:00:00,Pilaitės pr. nuo Sietyno g. iki Laisvės pr.,1074.0,1018.298,True
+623,2026-08-31 10:00:00,Pilaitės pr. nuo Sietyno g. iki Laisvės pr.,1391.0,1068.372,True
+623,2026-09-01 12:00:00,Pilaitės pr. nuo Sietyno g. iki Laisvės pr.,1103.0,1100.6431,True
+637,2026-07-06 15:00:00,Naugarduko g. nuo Naugarduko g. link iki Algirdo g.,1090.0,1000.0,True
+637,2026-08-22 16:00:00,Naugarduko g. nuo Naugarduko g. link iki Algirdo g.,1599.0,1283.5981,True
+637,2026-08-22 17:00:00,Naugarduko g. nuo Naugarduko g. link iki Algirdo g.,1728.0,1704.1334,True
+637,2026-08-22 18:00:00,Naugarduko g. nuo Naugarduko g. link iki Algirdo g.,1636.0,1272.302,True
+637,2026-08-22 19:00:00,Naugarduko g. nuo Naugarduko g. link iki Algirdo g.,1188.0,1000.0,True
+637,2026-08-22 20:00:00,Naugarduko g. nuo Naugarduko g. link iki Algirdo g.,1299.0,1000.0,True
+652,2026-03-31 12:00:00,Pamėnkalnio g. nuo Tauro g. (link Pylimo g.),1900.0,1072.3604,True
+653,2025-09-11 14:00:00,Pamėnkalnio g. nuo Vasario 16-osios g.,1697.0,1659.8865,True
+653,2025-09-22 12:00:00,Pamėnkalnio g. nuo Vasario 16-osios g.,1716.0,1465.3276,True
+653,2025-09-22 13:00:00,Pamėnkalnio g. nuo Vasario 16-osios g.,1680.0,1425.5264,True
+653,2025-09-22 14:00:00,Pamėnkalnio g. nuo Vasario 16-osios g.,2033.0,1659.8865,True
+653,2026-08-22 10:00:00,Pamėnkalnio g. nuo Vasario 16-osios g.,1945.0,1914.3604,True
+660,2026-05-28 19:00:00,K. Kalinausko g. nuo Tauro g. (link V. Kudirkos g.),1148.0,1130.4062,True
+660,2026-05-29 06:00:00,K. Kalinausko g. nuo Tauro g. (link V. Kudirkos g.),1184.0,1000.0,True
+664,2026-01-12 10:00:00,K. Kalinausko g. nuo Rožių al. iki Pylimo g.,1213.0,1000.0,True
+688,2025-09-14 14:00:00,Pylimo g. nuo Naugarduko g. iki Ligoninės g.,1451.0,1109.51,True
+718,2026-04-26 12:00:00,Mindaugo g. nuo Panerių g. iki Kauno g.,1390.0,1000.0,True
+738,2026-06-04 19:00:00,Žirmūnų g. link Kareivių g. (į centrą),1551.0,1548.0735,True
+738,2026-06-04 20:00:00,Žirmūnų g. link Kareivių g. (į centrą),2399.0,1600.051,True
+738,2026-06-04 21:00:00,Žirmūnų g. link Kareivių g. (į centrą),1624.0,1086.4528,True
+738,2026-06-04 22:00:00,Žirmūnų g. link Kareivių g. (į centrą),1726.0,1000.0,True
+738,2026-06-04 23:00:00,Žirmūnų g. link Kareivių g. (į centrą),1595.0,1314.5043,True
+738,2026-06-05 00:00:00,Žirmūnų g. link Kareivių g. (į centrą),2166.0,1823.2661,True
+792,2026-08-07 06:00:00,Lūžių g. nuo Taikos g. iki Justiniškių g.,131070.0,1346.438,False
+812,2025-09-03 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1272.0,1000.0,True
+812,2026-07-16 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1219.0,1000.0,True
+812,2026-07-16 15:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1413.0,1022.6724,True
+812,2026-07-18 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1066.0,1000.0,True
+812,2026-07-26 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1021.0,1000.0,True
+812,2026-07-31 13:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1105.0,1000.0,True
+812,2026-07-31 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1512.0,1000.0,True
+812,2026-07-31 15:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1247.0,1022.6724,True
+812,2026-08-03 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1042.0,1000.0,True
+812,2026-08-05 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1228.0,1000.0,True
+812,2026-08-06 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1489.0,1000.0,True
+812,2026-08-06 15:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1292.0,1022.6724,True
+812,2026-08-09 14:00:00,Vydūno g. nuo Įsruties g. iki Tolminkiemio g.,1169.0,1000.0,True
+818,2025-09-03 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1335.0,1000.0,True
+818,2026-07-15 15:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1031.0,1000.0,True
+818,2026-07-16 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1257.0,1000.0,True
+818,2026-07-16 15:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1428.0,1000.0,True
+818,2026-07-18 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1086.0,1000.0,True
+818,2026-07-26 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1047.0,1000.0,True
+818,2026-07-31 13:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1117.0,1000.0,True
+818,2026-07-31 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1512.0,1000.0,True
+818,2026-07-31 15:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1279.0,1000.0,True
+818,2026-08-03 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1073.0,1000.0,True
+818,2026-08-04 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1014.0,1000.0,True
+818,2026-08-05 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1256.0,1000.0,True
+818,2026-08-05 15:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1043.0,1000.0,True
+818,2026-08-06 13:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1011.0,1000.0,True
+818,2026-08-06 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1490.0,1000.0,True
+818,2026-08-06 15:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1328.0,1000.0,True
+818,2026-08-09 14:00:00,Vydūno g. nuo Karaliaučiaus g. iki Tolminkiemio g.,1211.0,1000.0,True
+833,2025-12-21 19:00:00,Subačiaus g. link Vitebsko g.,1385.0,1171.2843,True
+833,2025-12-21 20:00:00,Subačiaus g. link Vitebsko g.,1385.0,1000.0,True
+833,2025-12-21 21:00:00,Subačiaus g. link Vitebsko g.,1387.0,1094.7628,True
+833,2025-12-22 19:00:00,Subačiaus g. link Vitebsko g.,1405.0,1171.2843,True
+833,2025-12-22 20:00:00,Subačiaus g. link Vitebsko g.,1195.0,1000.0,True
+833,2025-12-22 21:00:00,Subačiaus g. link Vitebsko g.,1114.0,1094.7628,True
+834,2025-12-21 02:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1352.0,1000.0,True
+834,2025-12-21 03:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1263.0,1000.0,True
+834,2025-12-21 05:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1358.0,1000.0,True
+834,2025-12-21 20:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1384.0,1238.358,True
+834,2025-12-21 21:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1385.0,1000.0,True
+834,2025-12-21 22:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1383.0,1325.8085,True
+834,2025-12-21 23:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1383.0,1128.6608,True
+834,2025-12-22 02:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1383.0,1000.0,True
+834,2025-12-22 03:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1387.0,1000.0,True
+834,2025-12-22 05:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1400.0,1000.0,True
+834,2025-12-22 21:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1111.0,1000.0,True
+834,2025-12-22 22:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1404.0,1325.8085,True
+834,2025-12-22 23:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1404.0,1128.6608,True
+834,2025-12-23 02:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1402.0,1000.0,True
+834,2025-12-23 03:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1404.0,1000.0,True
+834,2025-12-23 05:00:00,Subačiaus g. nuo Drujos g. iki Vitebsko g.,1406.0,1000.0,True
+864,2026-01-11 02:00:00,Metalo g. link Geologų g. (nuo Eišiškių pl.),1624.0,1000.0,True
+880,2026-08-11 15:00:00,M. K. Čiurlionio g. nuo V. Kudirkos g. iki Raseinių g.,1373.0,1000.0,True
+880,2026-08-18 10:00:00,M. K. Čiurlionio g. nuo V. Kudirkos g. iki Raseinių g.,1505.0,1000.0,True
+880,2026-08-18 11:00:00,M. K. Čiurlionio g. nuo V. Kudirkos g. iki Raseinių g.,1141.0,1000.0,True
+880,2026-08-18 12:00:00,M. K. Čiurlionio g. nuo V. Kudirkos g. iki Raseinių g.,1614.0,1000.0,True
+880,2026-08-18 15:00:00,M. K. Čiurlionio g. nuo V. Kudirkos g. iki Raseinių g.,1287.0,1000.0,True
+910,2026-09-12 18:00:00,Virbeliškių g. link Justiniškių g.,1481.0,1091.8976,True
+917,2025-12-27 15:00:00,P. Lukšio g. nuo Verkių g. iki J. Kubiliaus g.,1628.0,1508.4591,True
+943,2026-08-28 19:00:00,Iešmininkų g. nuo Panerių g. iki Naugarduko g.,1004.0,1000.0,True
+979,2026-06-23 20:00:00,Gedimino pr. nuo J. Tumo-Vaižganto g. (link Katedros a.),1113.0,1112.9647,True
+1006,2026-07-19 20:00:00,Molėtų pl. link Santaros g. (į centrą),1339.0,1249.3059,True
+1006,2026-07-19 21:00:00,Molėtų pl. link Santaros g. (į centrą),1134.0,1000.0,True
+1006,2026-07-26 20:00:00,Molėtų pl. link Santaros g. (į centrą),1436.0,1249.3059,True
+1006,2026-07-26 21:00:00,Molėtų pl. link Santaros g. (į centrą),1025.0,1000.0,True
+1006,2026-08-02 20:00:00,Molėtų pl. link Santaros g. (į centrą),1327.0,1249.3059,True
+1006,2026-08-09 20:00:00,Molėtų pl. link Santaros g. (į centrą),1420.0,1249.3059,True
+1006,2026-08-30 20:00:00,Molėtų pl. link Santaros g. (į centrą),1290.0,1249.3059,True
+1073,2026-09-02 06:00:00,S. Batoro g. nuo Olandų g.,1205.0,1000.0,True
+1073,2026-09-03 06:00:00,S. Batoro g. nuo Olandų g.,1056.0,1000.0,True
+1073,2026-09-04 06:00:00,S. Batoro g. nuo Olandų g.,1093.0,1000.0,True
+1073,2026-09-07 06:00:00,S. Batoro g. nuo Olandų g.,1137.0,1000.0,True
+1073,2026-09-08 06:00:00,S. Batoro g. nuo Olandų g.,1153.0,1000.0,True
+1073,2026-09-09 06:00:00,S. Batoro g. nuo Olandų g.,1111.0,1000.0,True
+1073,2026-09-10 06:00:00,S. Batoro g. nuo Olandų g.,1108.0,1000.0,True
+1073,2026-09-11 06:00:00,S. Batoro g. nuo Olandų g.,1044.0,1000.0,True
+1073,2026-09-14 06:00:00,S. Batoro g. nuo Olandų g.,1141.0,1000.0,True
+1073,2026-09-15 06:00:00,S. Batoro g. nuo Olandų g.,1135.0,1000.0,True
+1073,2026-09-16 06:00:00,S. Batoro g. nuo Olandų g.,1120.0,1000.0,True
+1073,2026-09-17 06:00:00,S. Batoro g. nuo Olandų g.,1136.0,1000.0,True
+1073,2026-09-18 06:00:00,S. Batoro g. nuo Olandų g.,1024.0,1000.0,True
+1073,2026-09-21 06:00:00,S. Batoro g. nuo Olandų g.,1110.0,1000.0,True
+1073,2026-09-22 06:00:00,S. Batoro g. nuo Olandų g.,1141.0,1000.0,True
+1073,2026-09-23 06:00:00,S. Batoro g. nuo Olandų g.,1083.0,1000.0,True
+1073,2026-09-24 06:00:00,S. Batoro g. nuo Olandų g.,1014.0,1000.0,True
+1073,2026-09-25 06:00:00,S. Batoro g. nuo Olandų g.,1028.0,1000.0,True
+1073,2026-09-28 06:00:00,S. Batoro g. nuo Olandų g.,1126.0,1000.0,True
+1073,2026-09-29 06:00:00,S. Batoro g. nuo Olandų g.,1136.0,1000.0,True
+1073,2026-09-30 06:00:00,S. Batoro g. nuo Olandų g.,1150.0,1000.0,True
+1112,2026-07-19 21:00:00,Savanorių pr. link centro,1236.0,1000.0,True
+1112,2026-07-26 21:00:00,Savanorių pr. link centro,1405.0,1000.0,True
+1127,2025-10-15 14:00:00,Linkmenų g. nuo Konstitucijos pr.,1159.0,1000.0,True
+1127,2025-10-15 17:00:00,Linkmenų g. nuo Konstitucijos pr.,1256.0,1000.0,True
+1127,2025-10-17 02:00:00,Linkmenų g. nuo Konstitucijos pr.,1767.0,1000.0,True
+1127,2025-10-17 03:00:00,Linkmenų g. nuo Konstitucijos pr.,1839.0,1000.0,True
+1127,2025-10-17 04:00:00,Linkmenų g. nuo Konstitucijos pr.,1844.0,1000.0,True
+1127,2025-10-17 05:00:00,Linkmenų g. nuo Konstitucijos pr.,2007.0,1000.0,True
+1127,2025-10-17 06:00:00,Linkmenų g. nuo Konstitucijos pr.,1892.0,1000.0,True
+1127,2025-10-17 07:00:00,Linkmenų g. nuo Konstitucijos pr.,1999.0,1000.0,True
+1127,2025-10-17 08:00:00,Linkmenų g. nuo Konstitucijos pr.,1791.0,1000.0,True
+1127,2025-10-17 09:00:00,Linkmenų g. nuo Konstitucijos pr.,1498.0,1000.0,True
+1127,2025-10-17 11:00:00,Linkmenų g. nuo Konstitucijos pr.,1162.0,1000.0,True
+1127,2025-10-17 15:00:00,Linkmenų g. nuo Konstitucijos pr.,1433.0,1000.0,True
+1127,2025-10-17 17:00:00,Linkmenų g. nuo Konstitucijos pr.,1264.0,1000.0,True
+1127,2025-10-19 12:00:00,Linkmenų g. nuo Konstitucijos pr.,1325.0,1000.0,True
+1127,2025-10-23 20:00:00,Linkmenų g. nuo Konstitucijos pr.,2093.0,1000.0,True
+1127,2025-10-23 21:00:00,Linkmenų g. nuo Konstitucijos pr.,1991.0,1000.0,True
+1127,2025-10-23 22:00:00,Linkmenų g. nuo Konstitucijos pr.,1784.0,1000.0,True
+1127,2025-10-23 23:00:00,Linkmenų g. nuo Konstitucijos pr.,1868.0,1000.0,True
+1127,2025-10-24 00:00:00,Linkmenų g. nuo Konstitucijos pr.,1813.0,1000.0,True
+1127,2025-10-24 01:00:00,Linkmenų g. nuo Konstitucijos pr.,1860.0,1000.0,True
+1127,2025-10-24 02:00:00,Linkmenų g. nuo Konstitucijos pr.,2041.0,1000.0,True
+1127,2025-10-24 03:00:00,Linkmenų g. nuo Konstitucijos pr.,1851.0,1000.0,True
+1127,2025-10-25 05:00:00,Linkmenų g. nuo Konstitucijos pr.,1960.0,1000.0,True
+1127,2025-10-29 12:00:00,Linkmenų g. nuo Konstitucijos pr.,1521.0,1000.0,True
+1127,2025-10-29 14:00:00,Linkmenų g. nuo Konstitucijos pr.,1362.0,1000.0,True
+1127,2025-10-29 15:00:00,Linkmenų g. nuo Konstitucijos pr.,1652.0,1000.0,True
+1127,2025-10-30 19:00:00,Linkmenų g. nuo Konstitucijos pr.,1599.0,1000.0,True
+1127,2025-10-30 21:00:00,Linkmenų g. nuo Konstitucijos pr.,1521.0,1000.0,True
+1127,2025-10-30 22:00:00,Linkmenų g. nuo Konstitucijos pr.,1857.0,1000.0,True
+1127,2025-10-31 09:00:00,Linkmenų g. nuo Konstitucijos pr.,1746.0,1000.0,True
+1127,2025-10-31 12:00:00,Linkmenų g. nuo Konstitucijos pr.,1976.0,1000.0,True
+1127,2025-10-31 15:00:00,Linkmenų g. nuo Konstitucijos pr.,1483.0,1000.0,True
+1127,2025-11-01 08:00:00,Linkmenų g. nuo Konstitucijos pr.,1005.0,1000.0,True
+1127,2025-11-01 09:00:00,Linkmenų g. nuo Konstitucijos pr.,1979.0,1000.0,True
+1127,2025-11-01 15:00:00,Linkmenų g. nuo Konstitucijos pr.,1288.0,1000.0,True
+1127,2025-11-03 01:00:00,Linkmenų g. nuo Konstitucijos pr.,1253.0,1000.0,True
+1127,2025-11-03 02:00:00,Linkmenų g. nuo Konstitucijos pr.,1849.0,1000.0,True
+1127,2025-11-03 03:00:00,Linkmenų g. nuo Konstitucijos pr.,1800.0,1000.0,True
+1127,2025-11-03 05:00:00,Linkmenų g. nuo Konstitucijos pr.,1468.0,1000.0,True
+1127,2025-11-03 06:00:00,Linkmenų g. nuo Konstitucijos pr.,1212.0,1000.0,True
+1127,2025-11-03 07:00:00,Linkmenų g. nuo Konstitucijos pr.,1945.0,1000.0,True
+1127,2025-11-03 08:00:00,Linkmenų g. nuo Konstitucijos pr.,1443.0,1000.0,True
+1127,2025-11-03 13:00:00,Linkmenų g. nuo Konstitucijos pr.,1113.0,1000.0,True
+1127,2025-11-03 14:00:00,Linkmenų g. nuo Konstitucijos pr.,1246.0,1000.0,True
+1127,2025-11-03 15:00:00,Linkmenų g. nuo Konstitucijos pr.,1544.0,1000.0,True
+1127,2025-11-03 16:00:00,Linkmenų g. nuo Konstitucijos pr.,1970.0,1000.0,True
+1127,2025-11-03 17:00:00,Linkmenų g. nuo Konstitucijos pr.,1909.0,1000.0,True
+1127,2025-11-03 18:00:00,Linkmenų g. nuo Konstitucijos pr.,1274.0,1000.0,True
+1127,2025-11-04 01:00:00,Linkmenų g. nuo Konstitucijos pr.,1016.0,1000.0,True
+1127,2025-11-04 09:00:00,Linkmenų g. nuo Konstitucijos pr.,1461.0,1000.0,True
+1127,2025-11-05 07:00:00,Linkmenų g. nuo Konstitucijos pr.,1872.0,1000.0,True
+1127,2025-11-05 08:00:00,Linkmenų g. nuo Konstitucijos pr.,1622.0,1000.0,True
+1127,2025-11-05 17:00:00,Linkmenų g. nuo Konstitucijos pr.,1534.0,1000.0,True
+1127,2025-11-05 18:00:00,Linkmenų g. nuo Konstitucijos pr.,1794.0,1000.0,True
+1127,2025-11-05 19:00:00,Linkmenų g. nuo Konstitucijos pr.,1968.0,1000.0,True
+1127,2025-11-05 20:00:00,Linkmenų g. nuo Konstitucijos pr.,1608.0,1000.0,True
+1127,2025-11-06 11:00:00,Linkmenų g. nuo Konstitucijos pr.,1750.0,1000.0,True
+1127,2025-11-06 17:00:00,Linkmenų g. nuo Konstitucijos pr.,1410.0,1000.0,True
+1127,2025-11-06 18:00:00,Linkmenų g. nuo Konstitucijos pr.,1088.0,1000.0,True
+1127,2025-11-06 19:00:00,Linkmenų g. nuo Konstitucijos pr.,1098.0,1000.0,True
+1127,2025-11-07 11:00:00,Linkmenų g. nuo Konstitucijos pr.,1497.0,1000.0,True
+1127,2025-11-07 16:00:00,Linkmenų g. nuo Konstitucijos pr.,1261.0,1000.0,True
+1127,2025-11-12 11:00:00,Linkmenų g. nuo Konstitucijos pr.,1306.0,1000.0,True
+1127,2025-11-12 13:00:00,Linkmenų g. nuo Konstitucijos pr.,1829.0,1000.0,True
+1127,2025-11-13 11:00:00,Linkmenų g. nuo Konstitucijos pr.,1064.0,1000.0,True
+1127,2025-11-14 07:00:00,Linkmenų g. nuo Konstitucijos pr.,1386.0,1000.0,True
+1127,2025-11-14 08:00:00,Linkmenų g. nuo Konstitucijos pr.,1851.0,1000.0,True
+1127,2025-11-14 09:00:00,Linkmenų g. nuo Konstitucijos pr.,2141.0,1000.0,True
+1127,2025-11-14 16:00:00,Linkmenų g. nuo Konstitucijos pr.,1672.0,1000.0,True
+1127,2025-12-05 11:00:00,Linkmenų g. nuo Konstitucijos pr.,1726.0,1000.0,True
+1127,2025-12-05 12:00:00,Linkmenų g. nuo Konstitucijos pr.,1629.0,1000.0,True
+1127,2025-12-05 13:00:00,Linkmenų g. nuo Konstitucijos pr.,1901.0,1000.0,True
+1127,2025-12-05 14:00:00,Linkmenų g. nuo Konstitucijos pr.,1834.0,1000.0,True
+1127,2025-12-05 15:00:00,Linkmenų g. nuo Konstitucijos pr.,1849.0,1000.0,True
+1127,2025-12-05 16:00:00,Linkmenų g. nuo Konstitucijos pr.,1876.0,1000.0,True
+1127,2025-12-05 17:00:00,Linkmenų g. nuo Konstitucijos pr.,1859.0,1000.0,True
+1127,2025-12-05 18:00:00,Linkmenų g. nuo Konstitucijos pr.,1729.0,1000.0,True
+1127,2025-12-09 14:00:00,Linkmenų g. nuo Konstitucijos pr.,1277.0,1000.0,True
+1127,2025-12-10 11:00:00,Linkmenų g. nuo Konstitucijos pr.,1040.0,1000.0,True
+1127,2025-12-10 12:00:00,Linkmenų g. nuo Konstitucijos pr.,1960.0,1000.0,True
+1127,2025-12-10 13:00:00,Linkmenų g. nuo Konstitucijos pr.,1069.0,1000.0,True
+1127,2025-12-10 20:00:00,Linkmenų g. nuo Konstitucijos pr.,1738.0,1000.0,True
+1127,2025-12-10 21:00:00,Linkmenų g. nuo Konstitucijos pr.,1847.0,1000.0,True
+1127,2025-12-10 22:00:00,Linkmenų g. nuo Konstitucijos pr.,1402.0,1000.0,True
+1127,2025-12-11 00:00:00,Linkmenų g. nuo Konstitucijos pr.,1606.0,1000.0,True
+1127,2025-12-11 01:00:00,Linkmenų g. nuo Konstitucijos pr.,1189.0,1000.0,True
+1127,2025-12-11 02:00:00,Linkmenų g. nuo Konstitucijos pr.,1512.0,1000.0,True
+1127,2025-12-11 04:00:00,Linkmenų g. nuo Konstitucijos pr.,1245.0,1000.0,True
+1127,2025-12-11 05:00:00,Linkmenų g. nuo Konstitucijos pr.,1915.0,1000.0,True
+1127,2025-12-11 06:00:00,Linkmenų g. nuo Konstitucijos pr.,1878.0,1000.0,True
+1127,2025-12-11 07:00:00,Linkmenų g. nuo Konstitucijos pr.,1739.0,1000.0,True
+1127,2025-12-11 09:00:00,Linkmenų g. nuo Konstitucijos pr.,1940.0,1000.0,True
+1127,2025-12-11 11:00:00,Linkmenų g. nuo Konstitucijos pr.,1546.0,1000.0,True
+1146,2025-09-24 10:00:00,Iš IKEA į Vikingų g.,1039.0,1000.0,True
+1156,2026-07-19 19:00:00,Nemenčinės pl. ties Gvazdikų g. link centro ,1114.0,1000.0,True
+1156,2026-07-19 20:00:00,Nemenčinės pl. ties Gvazdikų g. link centro ,1042.0,1000.0,True
+1156,2026-07-26 19:00:00,Nemenčinės pl. ties Gvazdikų g. link centro ,1248.0,1000.0,True
+1156,2026-07-26 20:00:00,Nemenčinės pl. ties Gvazdikų g. link centro ,1118.0,1000.0,True
+1156,2026-08-05 20:00:00,Nemenčinės pl. ties Gvazdikų g. link centro ,1014.0,1000.0,True
+1156,2026-08-09 19:00:00,Nemenčinės pl. ties Gvazdikų g. link centro ,1158.0,1000.0,True
+1156,2026-08-30 19:00:00,Nemenčinės pl. ties Gvazdikų g. link centro ,1029.0,1000.0,True

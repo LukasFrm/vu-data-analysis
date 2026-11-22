@@ -47,6 +47,10 @@ def request_json(url: str, params: dict, attempts: int = 6) -> dict:
     last_error = None
     for attempt in range(attempts):
         try:
+            print(
+                f"Requesting ArcGIS endpoint {url} (attempt {attempt + 1}/{attempts})",
+                flush=True,
+            )
             with urllib.request.urlopen(request, timeout=180) as response:
                 body = response.read()
                 if response.headers.get("Content-Encoding", "").lower() == "gzip":
@@ -57,8 +61,14 @@ def request_json(url: str, params: dict, attempts: int = 6) -> dict:
             return payload
         except Exception as exc:
             last_error = exc
+            print(
+                f"ArcGIS request failed on attempt {attempt + 1}/{attempts}: {exc}",
+                flush=True,
+            )
             if attempt + 1 < attempts:
-                time.sleep(min(2**attempt, 20))
+                delay = min(2**attempt, 20)
+                print(f"Retrying in {delay} seconds...", flush=True)
+                time.sleep(delay)
     raise RuntimeError(f"Request failed after {attempts} attempts: {last_error}")
 
 
@@ -96,6 +106,7 @@ def naive_iso(epoch_ms: int | None) -> str:
 
 def download_month(month: str, directory: Path, page_size: int) -> tuple[str, int, Path]:
     where = month_where(month)
+    print(f"{month}: checking expected row count...", flush=True)
     expected = request_json(
         TABLE_URL,
         {"where": where, "returnCountOnly": "true", "f": "json"},
@@ -119,6 +130,11 @@ def download_month(month: str, directory: Path, page_size: int) -> tuple[str, in
         writer = csv.DictWriter(handle, fieldnames=fields)
         writer.writeheader()
         for offset in range(0, expected, page_size):
+            page_number = offset // page_size + 1
+            print(
+                f"{month}: requesting page {page_number} at offset {offset:,}...",
+                flush=True,
+            )
             payload = request_json(
                 TABLE_URL,
                 {
@@ -160,6 +176,7 @@ def download_month(month: str, directory: Path, page_size: int) -> tuple[str, in
                     }
                 )
             written += len(features)
+            print(f"{month}: {written:,}/{expected:,} rows", flush=True)
     if written != expected or len(seen_ids) != expected:
         raise RuntimeError(
             f"{month}: expected {expected:,}; wrote {written:,}; "
@@ -174,6 +191,7 @@ def write_measurement_points(months: list[str], directory: Path) -> Path:
         year, number = map(int, month.split("-"))
         clauses.append(f"(year = {year} AND month = {number})")
     where = " OR ".join(clauses)
+    print("Requesting measurement-point lookup...", flush=True)
     payload = request_json(
         SEGMENT_URL,
         {
@@ -186,6 +204,7 @@ def write_measurement_points(months: list[str], directory: Path) -> Path:
         },
     )
     rows = [feature["attributes"] for feature in payload.get("features", [])]
+    print(f"Received {len(rows):,} measurement-point records.", flush=True)
     grouped: dict[int, dict] = {}
     for row in rows:
         point = int(row["measurementpoint"])
@@ -280,6 +299,7 @@ def main() -> None:
                 monthly_paths.append(path)
                 print(f"Downloaded {month}: {count:,} rows", flush=True)
 
+        print("All monthly traffic files validated.", flush=True)
         lookup_path = write_measurement_points(months, staging)
         readme_path = staging / "README.txt"
         readme_path.write_text(
@@ -289,6 +309,7 @@ def main() -> None:
             f"Source: {TABLE_URL.removesuffix('/query')}\n",
             encoding="utf-8",
         )
+        print(f"Building archive at {args.output}...", flush=True)
         build_archive(monthly_paths + [lookup_path, readme_path], args.output)
     print(f"Saved: {args.output}")
 

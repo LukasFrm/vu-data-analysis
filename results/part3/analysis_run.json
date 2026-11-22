@@ -1,0 +1,67 @@
+{
+  "input_sha256": "f1d946250ebe155b4e4d97edc8be9b04570fbdfce80a0abad67d7a8349761137",
+  "analysis_period": "training only; coverage audit also includes the test period",
+  "split_timestamp": "2026-07-01 00:00:00",
+  "input_rows": 7008069,
+  "training_rows_part2_eligible": 5100093,
+  "training_rows_part3_eligible": 5099783,
+  "stable_training_points": 323,
+  "minimum_coverage_every_training_month": 0.8,
+  "quality_rule": "Training detector-hour log median + 8 scaled MAD; minimum upper threshold 1000; flags retained, no input overwritten",
+  "rain_matching": "Rain > 0 vs rain = 0; snow-free hours; same detector, year-month, weekday and hour; at least 2 rows in each arm; equal stratum weights",
+  "uncertainty": "95% percentile month-block bootstrap range, 2000 resamples, seed 42; matching and quality rules held fixed; few months, seasonality and selection limit calibration; not a causal confidence interval",
+  "rain_results": [
+    {
+      "subset": "part2_eligible",
+      "matched_strata": 94076,
+      "dry_mean_equal_stratum_weight": 396.15814208984375,
+      "rain_mean_equal_stratum_weight": 396.4824523925781,
+      "rain_minus_dry": 0.324310302734375,
+      "difference_pct": 0.08186384887196585,
+      "matched_dry_rows": 215709,
+      "matched_rain_rows": 193777,
+      "distinct_weather_hours": 5179,
+      "month_blocks": 6,
+      "bootstrap_difference_low": -10.3304562946674,
+      "bootstrap_difference_high": 10.615953184518522
+    },
+    {
+      "subset": "context_screened",
+      "matched_strata": 94020,
+      "dry_mean_equal_stratum_weight": 395.73388671875,
+      "rain_mean_equal_stratum_weight": 396.3426818847656,
+      "rain_minus_dry": 0.608795166015625,
+      "difference_pct": 0.1538395336986298,
+      "matched_dry_rows": 215580,
+      "matched_rain_rows": 193653,
+      "distinct_weather_hours": 5179,
+      "month_blocks": 6,
+      "bootstrap_difference_low": -10.2697496149948,
+      "bootstrap_difference_high": 10.928111640948178
+    },
+    {
+      "subset": "stable_training_points",
+      "matched_strata": 46560,
+      "dry_mean_equal_stratum_weight": 392.7239685058594,
+      "rain_mean_equal_stratum_weight": 397.05413818359375,
+      "rain_minus_dry": 4.330169677734375,
+      "difference_pct": 1.1025987780192592,
+      "matched_dry_rows": 108001,
+      "matched_rain_rows": 95648,
+      "distinct_weather_hours": 5159,
+      "month_blocks": 6,
+      "bootstrap_difference_low": -8.531692648515966,
+      "bootstrap_difference_high": 12.795100519638819
+    }
+  ],
+  "inference_limit": "Descriptive associations, not causal effects or independent detector replications; weather shared across points and autocorrelated",
+  "feature_exported": true,
+  "lag_interpretation": "Exact local-clock offsets; invalid/missing source counts produce missing lags; test lags assume observed past counts in rolling one-hour prediction, not fixed-origin multi-hour forecasts",
+  "weather_interpretation": "Observed contemporaneous weather; forecast deployment requires weather forecasts",
+  "unseen_quality_reference": "No contextual flag when detector-hour absent from training; base eligibility still applies",
+  "dependencies": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2"
+  }
+}

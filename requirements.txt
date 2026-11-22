@@ -3,3 +3,4 @@ numpy
 pyarrow
 tqdm
 scikit-learn
+matplotlib

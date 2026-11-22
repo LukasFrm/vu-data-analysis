@@ -1,0 +1,6 @@
+step,removed_at_step,remaining_rows,rule_owner
+Joined unique detector-hours,0,7008069,project preprocessing
+Require segment label,38530,6969539,project preprocessing
+Exclude labels containing mygtuk,9453,6960086,project preprocessing
+Require count <= 10000,127,6959959,project preprocessing
+Require at least one weather value,0,6959959,project preprocessing
