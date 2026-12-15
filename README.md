@@ -270,15 +270,36 @@ python3.14 -m venv .venv-part4
 source .venv-part4/bin/activate
 pip install -r requirements-part4-lock.txt
 python -m unittest test_part4_data test_part4_model -v
+```
+
+If `data/processed/judu_traffic_weather_hourly.parquet` is missing, rebuild it
+before training. Prepare the hourly weather parquet from the committed
+Open-Meteo JSON, then merge it with the bundled JUDU archive. Both steps run
+offline.
+
+```bash
+python - <<'PY'
+import json
+
+from download_weather import OUTPUT_PATH, RAW_JSON_PATH, prepare_weather
+
+payload = json.loads(RAW_JSON_PATH.read_text(encoding="utf-8"))
+weather = prepare_weather(payload)
+OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+weather.to_parquet(OUTPUT_PATH, index=False, compression="zstd")
+PY
+python prepare_part2_data.py
+```
+
+Train and evaluate the models using the joined input.
+
+```bash
 python part4_model.py --output results/part4_reproduction
 ```
 
-If the joined input is unavailable, first run `python prepare_part2_data.py`
-using the included raw data. The training command uses CPU, four threads and
-seed 42 by default; the command above writes a separate run to
-`results/part4_reproduction/`, preserving the recorded evidence in `results/part4/`.
-Choose a new output directory for another run; `--overwrite` explicitly permits
-replacement. A small pipeline check can use
+The training command uses CPU, four threads and seed 42 by default. It writes to
+`results/part4_reproduction/`. Choose a new output directory for another run.
+Use `--overwrite` to replace an existing run. A small pipeline check can use
 `--smoke-rows 30000 --epochs 3 --output results/part4_smoke`; its sampled results
 are not comparable to the full-data evaluation.
 
