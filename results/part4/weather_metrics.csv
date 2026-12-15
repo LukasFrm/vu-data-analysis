@@ -1,0 +1,50 @@
+model,condition,definition,conditions_overlap,condition_rows,rows,mae,rmse,r2,mse,mean_error
+global_mean,overall,all holdout observations,True,1775683,1775683,266.22654043348473,369.4478814248054,-0.0007376199039061948,136491.7370892771,-10.030195106907483
+historical_mean,overall,all holdout observations,True,1775683,1775683,60.15356250111879,125.96179576379792,0.8836700471112439,15866.373992040739,-5.529032510526846
+lag24,overall,all holdout observations,True,1775683,1775683,65.92997084307541,153.27161157061008,0.8277586928011003,23492.186913451977,0.056183610069987025
+ann_time_site,overall,all holdout observations,True,1775683,1775683,61.73257035311948,125.87083800224458,0.8838379915536083,15843.467859387298,4.384125562973796
+ann_time_site_weather,overall,all holdout observations,True,1775683,1775683,64.12862374841625,131.04951128475696,0.8740829105128567,17173.974407973645,8.129313128836612
+ann_time_site_history,overall,all holdout observations,True,1775683,1775683,30.19540396773332,71.68454335365121,0.962323989323252,5138.6737558215,-0.6199270825569553
+ann_time_site_weather_history,overall,all holdout observations,True,1775683,1775683,31.067200695722033,72.91124955737287,0.9610234901394938,5316.050312017505,0.106848770079902
+global_mean,rain,rain > 0 mm; no snow exclusion,True,491863,491863,283.1958322809985,404.93122590068947,-0.044229814744729534,163969.2977094352,-83.33756060465169
+historical_mean,rain,rain > 0 mm; no snow exclusion,True,491863,491863,67.8382616928483,134.1992031610657,0.8853079206100041,18009.426129064985,-0.558060335512167
+lag24,rain,rain > 0 mm; no snow exclusion,True,491863,491863,73.06955802985539,153.2547614905412,0.8504241410401718,23487.02191952267,2.187420794207674
+ann_time_site,rain,rain > 0 mm; no snow exclusion,True,491863,491863,70.51374686535607,136.13867458807007,0.8819688635677219,18533.73871859644,10.156935003969847
+ann_time_site_weather,rain,rain > 0 mm; no snow exclusion,True,491863,491863,73.82680907345915,142.2731490141546,0.8710921275629323,20241.648930403837,10.640940022738306
+ann_time_site_history,rain,rain > 0 mm; no snow exclusion,True,491863,491863,34.33529969382353,72.35362995976679,0.9666608747021885,5235.047768354863,0.281346479392687
+ann_time_site_weather_history,rain,rain > 0 mm; no snow exclusion,True,491863,491863,36.47474636020237,75.54115894888437,0.9636586681569984,5706.466695340614,-2.572720236179222
+global_mean,dry,rain = 0 mm; no snow exclusion,True,1283820,1283820,259.7251875989802,354.9146491493064,-0.0025948022594453057,125964.40818077525,18.055658607645146
+historical_mean,dry,rain = 0 mm; no snow exclusion,True,1283820,1283820,57.20936534065888,122.65935773221752,0.8802490490577743,15045.318039280108,-7.433534143870496
+lag24,dry,rain = 0 mm; no snow exclusion,True,1283820,1283820,63.19461949128842,153.27806675969234,0.8130017137050741,23494.165749588698,-0.7603457438125784
+ann_time_site,dry,rain = 0 mm; no snow exclusion,True,1283820,1283820,58.36828577830507,121.7076783230826,0.8821000681247448,14812.758962794951,2.172420362808164
+ann_time_site_weather,dry,rain = 0 mm; no snow exclusion,True,1283820,1283820,60.413010556121705,126.48586043869975,0.8726609641950291,15998.67289091823,7.1670471266593845
+ann_time_site_history,dry,rain = 0 mm; no snow exclusion,True,1283820,1283820,28.609308150935085,71.4265392037077,0.9593933825417618,5101.750502618795,-0.9652271386405471
+ann_time_site_weather_history,dry,rain = 0 mm; no snow exclusion,True,1283820,1283820,28.995437027008123,71.87817609409272,0.9588782399158822,5166.472198613403,1.1334575237413433
+global_mean,snow,snowfall > 0 or snow_depth > 0,True,0,0,,,,,
+historical_mean,snow,snowfall > 0 or snow_depth > 0,True,0,0,,,,,
+lag24,snow,snowfall > 0 or snow_depth > 0,True,0,0,,,,,
+ann_time_site,snow,snowfall > 0 or snow_depth > 0,True,0,0,,,,,
+ann_time_site_weather,snow,snowfall > 0 or snow_depth > 0,True,0,0,,,,,
+ann_time_site_history,snow,snowfall > 0 or snow_depth > 0,True,0,0,,,,,
+ann_time_site_weather_history,snow,snowfall > 0 or snow_depth > 0,True,0,0,,,,,
+global_mean,freezing,temperature_2m <= 0 degrees C,True,0,0,,,,,
+historical_mean,freezing,temperature_2m <= 0 degrees C,True,0,0,,,,,
+lag24,freezing,temperature_2m <= 0 degrees C,True,0,0,,,,,
+ann_time_site,freezing,temperature_2m <= 0 degrees C,True,0,0,,,,,
+ann_time_site_weather,freezing,temperature_2m <= 0 degrees C,True,0,0,,,,,
+ann_time_site_history,freezing,temperature_2m <= 0 degrees C,True,0,0,,,,,
+ann_time_site_weather_history,freezing,temperature_2m <= 0 degrees C,True,0,0,,,,,
+global_mean,above_freezing,temperature_2m > 0 degrees C,True,1775683,1775683,266.22654043348473,369.4478814248054,-0.0007376199039061948,136491.7370892771,-10.030195106907483
+historical_mean,above_freezing,temperature_2m > 0 degrees C,True,1775683,1775683,60.15356250111879,125.96179576379792,0.8836700471112439,15866.373992040739,-5.529032510526846
+lag24,above_freezing,temperature_2m > 0 degrees C,True,1775683,1775683,65.92997084307541,153.27161157061008,0.8277586928011003,23492.186913451977,0.056183610069987025
+ann_time_site,above_freezing,temperature_2m > 0 degrees C,True,1775683,1775683,61.73257035311948,125.87083800224458,0.8838379915536083,15843.467859387298,4.384125562973796
+ann_time_site_weather,above_freezing,temperature_2m > 0 degrees C,True,1775683,1775683,64.12862374841625,131.04951128475696,0.8740829105128567,17173.974407973645,8.129313128836612
+ann_time_site_history,above_freezing,temperature_2m > 0 degrees C,True,1775683,1775683,30.19540396773332,71.68454335365121,0.962323989323252,5138.6737558215,-0.6199270825569553
+ann_time_site_weather_history,above_freezing,temperature_2m > 0 degrees C,True,1775683,1775683,31.067200695722033,72.91124955737287,0.9610234901394938,5316.050312017505,0.106848770079902
+global_mean,rain_missing,rain missing or nonfinite,True,0,0,,,,,
+historical_mean,rain_missing,rain missing or nonfinite,True,0,0,,,,,
+lag24,rain_missing,rain missing or nonfinite,True,0,0,,,,,
+ann_time_site,rain_missing,rain missing or nonfinite,True,0,0,,,,,
+ann_time_site_weather,rain_missing,rain missing or nonfinite,True,0,0,,,,,
+ann_time_site_history,rain_missing,rain missing or nonfinite,True,0,0,,,,,
+ann_time_site_weather_history,rain_missing,rain missing or nonfinite,True,0,0,,,,,

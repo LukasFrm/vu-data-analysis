@@ -1,0 +1,129 @@
+{
+  "status": "complete",
+  "smoke_test": false,
+  "input_sha256": "f1d946250ebe155b4e4d97edc8be9b04570fbdfce80a0abad67d7a8349761137",
+  "input_file": "judu_traffic_weather_hourly.parquet",
+  "validation_start": "2026-04-01",
+  "test_start": "2026-07-01",
+  "test_end_exclusive": "2026-10-01",
+  "validation_split": {
+    "eligibility_rule": "model_eligible & finite(vehicle_count) & vehicle_count >= 0; no contextual screen or stable-cohort restriction",
+    "fit_end_exclusive": "2026-04-01T00:00:00",
+    "evaluation_end_exclusive": "2026-07-01T00:00:00",
+    "input_rows": 7008069,
+    "training_candidate_rows": 4075372,
+    "training_excluded_ineligible": 29347,
+    "train_rows": 4046025,
+    "training_sites": 979,
+    "evaluation_candidate_rows": 1062791,
+    "evaluation_excluded_ineligible": 8723,
+    "evaluation_eligible_rows": 1054068,
+    "evaluation_excluded_unknown_sites": 5669,
+    "evaluation_rows": 1048399,
+    "evaluation_sites": 534,
+    "rows_after_evaluation_end": 1869906,
+    "train_start": "2025-09-01T00:00:00",
+    "train_last_timestamp": "2026-03-31T22:00:00",
+    "evaluation_start": "2026-04-01T01:00:00",
+    "evaluation_last_timestamp": "2026-06-30T23:00:00"
+  },
+  "test_split": {
+    "eligibility_rule": "model_eligible & finite(vehicle_count) & vehicle_count >= 0; no contextual screen or stable-cohort restriction",
+    "fit_end_exclusive": "2026-07-01T00:00:00",
+    "evaluation_end_exclusive": "2026-10-01T00:00:00",
+    "input_rows": 7008069,
+    "training_candidate_rows": 5138163,
+    "training_excluded_ineligible": 38070,
+    "train_rows": 5100093,
+    "training_sites": 984,
+    "evaluation_candidate_rows": 1869906,
+    "evaluation_excluded_ineligible": 10040,
+    "evaluation_eligible_rows": 1859866,
+    "evaluation_excluded_unknown_sites": 84183,
+    "evaluation_rows": 1775683,
+    "evaluation_sites": 946,
+    "rows_after_evaluation_end": 0,
+    "train_start": "2025-09-01T00:00:00",
+    "train_last_timestamp": "2026-06-30T23:00:00",
+    "evaluation_start": "2026-07-01T00:00:00",
+    "evaluation_last_timestamp": "2026-09-30T23:00:00"
+  },
+  "actual_rows": {
+    "fit": 4046025,
+    "validation": 1048399,
+    "refit": 5100093,
+    "test": 1775683
+  },
+  "network_config": {
+    "hidden": [
+      64,
+      32
+    ],
+    "site_embedding": 16,
+    "slot_embedding": 8,
+    "weather_embedding": 4,
+    "dropout": 0.05
+  },
+  "seed": 42,
+  "device": "cpu",
+  "threads": 4,
+  "batch_size": 8192,
+  "max_epochs": 20,
+  "patience": 4,
+  "minimum_improvement_mae": 0.02,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 5.0,
+  "training_loss": "MSE on vehicle_count / training target standard deviation",
+  "selection_metric": "validation MAE on original count scale",
+  "eligibility": "Inherited Part 2 model_eligible plus finite nonnegative target; contextual screen and stable cohort not used",
+  "lag_quality": "Exact earlier local-clock values passing static eligibility; no full-period learned flags reused",
+  "forecast_scope": "Contemporaneous weather prediction; history variants additionally require observed earlier traffic in a rolling setup",
+  "interpretation": "Predictive weather increment, not a causal effect; one seed, changing detector availability and one holdout period",
+  "versions": {
+    "torch": "2.15.0",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "python": "3.14.8",
+  "source_sha256": {
+    "part4_model.py": "ac30a672dde996759eea3737ba09701df36aa844f5df042a6f0f2b06e63234f2",
+    "part4_data.py": "e9d1bc5796e3aadb84648814628a3660ded1450114eefeee058e59fc7498dbcb",
+    "part4_diagnostics.py": "83e1d57226f004fbb337ebe3986804595718ae1bb64aafa2a89b6afc9c6e0461"
+  },
+  "elapsed_seconds": 458.4413580420078,
+  "selected_model": "ann_time_site_history",
+  "selection": {
+    "ann_time_site": {
+      "selected_epoch": 16,
+      "validation_mae": 58.25630066212071,
+      "weather": false,
+      "history": false,
+      "parameters": 21897
+    },
+    "ann_time_site_weather": {
+      "selected_epoch": 20,
+      "validation_mae": 58.045251737724115,
+      "weather": true,
+      "history": false,
+      "parameters": 23997
+    },
+    "ann_time_site_history": {
+      "selected_epoch": 19,
+      "validation_mae": 31.008123784704715,
+      "weather": false,
+      "history": true,
+      "parameters": 22281
+    },
+    "ann_time_site_weather_history": {
+      "selected_epoch": 19,
+      "validation_mae": 33.432559577418395,
+      "weather": true,
+      "history": true,
+      "parameters": 24381
+    }
+  }
+}

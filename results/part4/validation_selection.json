@@ -1,0 +1,34 @@
+{
+  "selected_model": "ann_time_site_history",
+  "models": {
+    "ann_time_site": {
+      "selected_epoch": 16,
+      "validation_mae": 58.25630066212071,
+      "weather": false,
+      "history": false,
+      "parameters": 21897
+    },
+    "ann_time_site_weather": {
+      "selected_epoch": 20,
+      "validation_mae": 58.045251737724115,
+      "weather": true,
+      "history": false,
+      "parameters": 23997
+    },
+    "ann_time_site_history": {
+      "selected_epoch": 19,
+      "validation_mae": 31.008123784704715,
+      "weather": false,
+      "history": true,
+      "parameters": 22281
+    },
+    "ann_time_site_weather_history": {
+      "selected_epoch": 19,
+      "validation_mae": 33.432559577418395,
+      "weather": true,
+      "history": true,
+      "parameters": 24381
+    }
+  },
+  "rule": "Minimum validation MAE selects an epoch per variant and the diagnostic model before holdout evaluation"
+}
