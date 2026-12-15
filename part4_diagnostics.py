@@ -14,20 +14,26 @@ from sklearn.metrics import r2_score
 
 
 MODELS = (
-    "global_mean", "historical_mean", "lag24", "ann_time_site",
+    "global_mean", "historical_mean", "lag1", "lag24", "linear_lags", "ann_time_site",
     "ann_time_site_weather", "ann_time_site_history", "ann_time_site_weather_history",
 )
-ANN_MODELS = MODELS[3:]
+ANN_MODELS = tuple(model for model in MODELS if model.startswith("ann_"))
 LABELS = {
     "global_mean": "Global mean",
     "historical_mean": "Historical mean",
+    "lag1": "Lag 1 h",
     "lag24": "Lag 24 h",
+    "linear_lags": "Linear lag model",
     "ann_time_site": "ANN: time/site",
     "ann_time_site_weather": "ANN: +weather",
     "ann_time_site_history": "ANN: +history",
     "ann_time_site_weather_history": "ANN: +weather/history",
 }
-COLORS = dict(zip(MODELS, ("#777777", "#a15b2f", "#7b55a1", "#2878b5", "#1c9a87", "#d89b25", "#c54e56")))
+COLORS = dict(zip(
+    MODELS,
+    ("#777777", "#a15b2f", "#676144", "#7b55a1", "#405979", "#2878b5", "#1c9a87", "#d89b25", "#c54e56"),
+    strict=True,
+))
 
 
 def _metrics(actual: np.ndarray, prediction: np.ndarray) -> dict:
@@ -224,6 +230,7 @@ def _weather_ablation(frame: pd.DataFrame, output: Path) -> None:
             rows.append({
                 "pair": pair, "reduced_model": reduced, "full_model": full,
                 "condition": condition, "definition": definition, "rows": int(common.sum()),
+                "distinct_clock_hours": int(frame.loc[common, "timestamp_local"].nunique()),
                 "reduced_mae": reduced_metrics["mae"], "full_mae": full_metrics["mae"],
                 "delta_mae_full_minus_reduced": delta,
                 "interpretation": "negative delta favours weather; predictive comparison, not causal",

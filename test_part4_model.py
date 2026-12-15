@@ -16,7 +16,7 @@ import torch
 
 from part4_data import FeatureEncoder, LAG_COLUMNS, TIME_NUMERIC, WEATHER_NUMERIC
 from part4_model import (
-    NetworkConfig, TrafficMLP, load_checkpoint, predict, regression_metrics,
+    NetworkConfig, TrafficMLP, baseline_predictions, load_checkpoint, predict, regression_metrics,
     save_checkpoint, seed_everything, tensors, train_network,
 )
 
@@ -57,6 +57,29 @@ def small_config() -> NetworkConfig:
 class ModelTests(unittest.TestCase):
     def setUp(self):
         seed_everything(42, 1)
+
+    def test_history_baselines_use_earlier_counts_and_training_fallback(self):
+        train = pd.DataFrame({
+            "measurementpoint": [10] * 4,
+            "hour": [8] * 4,
+            "weekday_hour": [8] * 4,
+            "vehicle_count": [3.0, 7.0, 11.0, 7.0],
+            "count_lag_1h": [3.0, 5.0, 7.0, np.nan],
+            "count_lag_24h": [12.0] * 4,
+            "count_lag_168h": [4.0] * 4,
+        })
+        evaluation = pd.DataFrame({
+            "measurementpoint": [10] * 3,
+            "hour": [8] * 3,
+            "weekday_hour": [8] * 3,
+            "count_lag_1h": [4.0, np.nan, 0.0],
+            "count_lag_24h": [12.0, np.nan, 12.0],
+            "count_lag_168h": [4.0, np.nan, 4.0],
+        })
+        predictions = baseline_predictions(train, evaluation)
+        np.testing.assert_array_equal(predictions["lag1"], [4.0, 7.0, 0.0])
+        np.testing.assert_array_equal(predictions["lag24"], [12.0, 7.0, 12.0])
+        np.testing.assert_allclose(predictions["linear_lags"], [5.0, 7.0, 0.0])
 
     def test_metrics_use_count_units_and_predicted_minus_actual_bias(self):
         metrics = regression_metrics([1, 2, 3, 4], [0, 4, 2, 2])

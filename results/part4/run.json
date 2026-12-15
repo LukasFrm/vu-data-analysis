@@ -90,11 +90,11 @@
   },
   "python": "3.14.8",
   "source_sha256": {
-    "part4_model.py": "ac30a672dde996759eea3737ba09701df36aa844f5df042a6f0f2b06e63234f2",
+    "part4_model.py": "cbb64ace340ae5635d06467aff75787fafdfd779c2696304b96cd29d2fbbea1f",
     "part4_data.py": "e9d1bc5796e3aadb84648814628a3660ded1450114eefeee058e59fc7498dbcb",
-    "part4_diagnostics.py": "83e1d57226f004fbb337ebe3986804595718ae1bb64aafa2a89b6afc9c6e0461"
+    "part4_diagnostics.py": "6830c0d4aa919a70656c65156125664c501a07dc1a2c4dcdc5165e08824f3d96"
   },
-  "elapsed_seconds": 458.4413580420078,
+  "elapsed_seconds": 431.4589035829995,
   "selected_model": "ann_time_site_history",
   "selection": {
     "ann_time_site": {

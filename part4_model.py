@@ -16,11 +16,14 @@ import time
 
 import numpy as np
 import pandas as pd
+from sklearn.impute import SimpleImputer
+from sklearn.linear_model import LinearRegression
+from sklearn.pipeline import make_pipeline
 import torch
 from torch import nn
 from torch.utils.data import DataLoader, TensorDataset
 
-from part4_data import FeatureEncoder, base_eligible, load_data, temporal_split
+from part4_data import RAW_LAG_COLUMNS, FeatureEncoder, base_eligible, load_data, temporal_split
 
 ROOT = Path(__file__).resolve().parent
 VARIANTS = {
@@ -217,10 +220,19 @@ def baseline_predictions(train: pd.DataFrame, evaluation: pd.DataFrame) -> dict:
         index = evaluation[keys[0]] if len(keys) == 1 else pd.MultiIndex.from_frame(evaluation[keys])
         estimate = means.reindex(index).to_numpy(dtype=np.float32)
         predictions = np.where(np.isfinite(estimate), estimate, predictions)
-    lag = evaluation.count_lag_24h.to_numpy(dtype=np.float32)
-    return {"global_mean": np.full(len(evaluation), global_mean, dtype=np.float32),
-            "historical_mean": predictions,
-            "lag24": np.where(np.isfinite(lag), lag, predictions)}
+    baselines = {"global_mean": np.full(len(evaluation), global_mean, dtype=np.float32),
+                 "historical_mean": predictions}
+    for hours in (1, 24):
+        lag = evaluation[f"count_lag_{hours}h"].to_numpy(dtype=np.float32)
+        baselines[f"lag{hours}"] = np.where(np.isfinite(lag), lag, predictions)
+
+    linear_lags = make_pipeline(
+        SimpleImputer(strategy="median", add_indicator=True, keep_empty_features=True),
+        LinearRegression(),
+    )
+    linear_lags.fit(train[RAW_LAG_COLUMNS], train.vehicle_count)
+    baselines["linear_lags"] = np.maximum(linear_lags.predict(evaluation[RAW_LAG_COLUMNS]), 0.0)
+    return baselines
 
 
 def sha256(path: Path) -> str:

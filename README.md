@@ -197,11 +197,11 @@ recent traffic:
 
 The pipeline reads the Part 2 merged table and regenerates deterministic Part 3
 features. It retains `model_eligible` rows with finite, nonnegative targets.
-Part 3's contextual screen and stable-cohort flags were fitted using all of
-September-June; reusing them while validating April-June would introduce later
-information into training. They are therefore not used in this primary model
-comparison. Missing lags remain missing before training-fitted imputation;
-missing readings never become zero traffic.
+Part 3 used April-June data to set outlier thresholds and identify consistently
+reporting detectors. Reusing those decisions would let the Part 4 validation
+period influence which September-March rows entered training. Part 4 uses the
+inherited eligibility rules. Missing lags remain missing before training-fitted
+imputation.
 
 Training uses September 2025-March 2026. April-June validation selects the epoch
 with the lowest MAE (mean absolute error) for each variant and the model used for
@@ -217,9 +217,12 @@ shuffled minibatches, normalized-target MSE (mean squared error), backpropagatio
 AdamW and saved checkpoints. Validation and testing read contiguous batches in
 evaluation order. Validation runs use early stopping. Refitting uses the selected
 epoch count. All models are evaluated on the same eligible holdout rows using
-MAE, RMSE (root mean squared
-error), R² and signed mean error. Global mean, detector/weekday-hour historical
-mean and 24-hour persistence baselines are fitted using the same training data.
+MAE, RMSE (root mean squared error), R² and signed mean error. The baselines use
+the same training data. They include a global mean, a detector/weekday-hour
+historical mean, 1-hour and 24-hour persistence with historical-mean fallbacks,
+and linear regression on the raw 1-, 24- and 168-hour lags. The linear regression
+uses training-median imputation and missingness indicators. Its predictions have
+a zero lower bound.
 
 Weather ablations compare paired errors with and without weather, both overall
 and for rainy/dry observations. Historical weather supports retrospective,
@@ -234,25 +237,27 @@ detector coverage; holidays, events and roadworks remain outside these models.
 
 ### Recorded results
 
-All seven models were evaluated on the same **1,775,683 detector-hour rows** in
+All nine models were evaluated on the same **1,775,683 detector-hour rows** in
 July-September 2026. MAE and RMSE are in vehicle passages per detector-hour.
 
 | Model | MAE | RMSE | R² |
 |---|---:|---:|---:|
 | Global mean | 266.23 | 369.45 | -0.001 |
 | Detector/weekday-hour historical mean | 60.15 | 125.96 | 0.884 |
+| 1-hour persistence | 62.88 | 127.16 | 0.881 |
 | 24-hour persistence | 65.93 | 153.27 | 0.828 |
+| Linear lag regression | 49.33 | 103.26 | 0.922 |
 | ANN: time/site | 61.73 | 125.87 | 0.884 |
 | ANN: time/site + weather | 64.13 | 131.05 | 0.874 |
 | ANN: time/site + history | 30.20 | 71.68 | 0.962 |
 | ANN: time/site + weather/history | 31.07 | 72.91 | 0.961 |
 
 The history-only ANN was selected by validation MAE and achieved the lowest
-holdout error. Adding weather raised holdout MAE by **2.40** without history and
-**0.87** with history. This run does not show a predictive benefit from the
-weather inputs; it does not establish that weather has no causal effect on
-traffic. Full values and paired comparisons are in `results/part4/metrics.csv`
-and `results/part4/weather_ablation.csv`.
+holdout error. In the pair without history, weather lowered validation MAE from
+**58.26** to **58.05** and raised holdout MAE from **61.73** to **64.13**. In the pair
+with history, weather raised holdout MAE by **0.87**. The rainy comparison spans
+**615 distinct clock hours**. Full values and paired comparisons are in
+`results/part4/metrics.csv` and `results/part4/weather_ablation.csv`.
 
 ### Reproduce training and evaluation
 
