@@ -198,15 +198,19 @@ def fit_and_score(
     return result, elapsed
 
 
-def main() -> None:
+def main(
+    data_path: Path = DATA_PATH,
+    metrics_path: Path = METRICS_PATH,
+    run_metadata_path: Path = RUN_METADATA_PATH,
+) -> None:
     if (
-        not DATA_PATH.exists()
+        not data_path.exists()
     ):
         raise FileNotFoundError(
-            f"Missing merged dataset: {DATA_PATH}. Run prepare_part2_data.py first."
+            f"Missing merged dataset: {data_path}. Run prepare_part2_data.py first."
         )
     print("Reading merged detector-hour dataset...")
-    data = pd.read_parquet(DATA_PATH)
+    data = pd.read_parquet(data_path)
     data = data.loc[
         data["vehicle_count"].notna()
         & data["model_eligible"]
@@ -316,11 +320,11 @@ def main() -> None:
     results.append(ridge_weather)
 
     metrics = pd.DataFrame(results)
-    METRICS_PATH.parent.mkdir(
+    metrics_path.parent.mkdir(
         parents=True, exist_ok=True
     )
     metrics.to_csv(
-        METRICS_PATH, index=False
+        metrics_path, index=False
     )
 
     metadata = {
@@ -349,14 +353,14 @@ def main() -> None:
         + WEATHER_CATEGORICAL,
         "weather_numeric_features": WEATHER_NUMERIC,
     }
-    RUN_METADATA_PATH.write_text(
+    run_metadata_path.write_text(
         json.dumps(metadata, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
     print("\nBenchmark results:")
     print(metrics.to_string(index=False))
     print(
-        f"\nSaved metrics: {METRICS_PATH}"
+        f"\nSaved metrics: {metrics_path}"
     )
 
 

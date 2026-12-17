@@ -8,6 +8,7 @@ collapsed to one row because JUDU publishes only one row for that clock hour.
 
 from __future__ import annotations
 
+import argparse
 import json
 import urllib.parse
 import urllib.request
@@ -187,7 +188,20 @@ def prepare_weather(
     return prepared
 
 
+def prepare_archived_weather(output: Path = OUTPUT_PATH) -> None:
+    """Recreate the hourly table without downloading or changing the raw response."""
+    payload = json.loads(RAW_JSON_PATH.read_text(encoding="utf-8"))
+    output.parent.mkdir(parents=True, exist_ok=True)
+    prepare_weather(payload).to_parquet(output, index=False, compression="zstd")
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--offline", action="store_true", help="use the bundled Open-Meteo JSON")
+    if parser.parse_args().offline:
+        prepare_archived_weather()
+        print(f"Prepared archived weather: {OUTPUT_PATH}")
+        return
     RAW_DIR.mkdir(
         parents=True, exist_ok=True
     )

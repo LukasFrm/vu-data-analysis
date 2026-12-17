@@ -6,11 +6,21 @@ vu-data-analysis/
 ├── README.md                                         # Project overview and reproduction instructions.
 ├── FILE_TREE.md                                      # Annotated inventory of the submitted repository.
 ├── requirements.txt                                  # Python dependencies for the data and modelling pipeline.
-├── requirements-lock.txt                             # Exact package versions from the verified environment.
+├── requirements-lock.txt                             # Original dependency versions for Parts 1-3.
 ├── requirements-part4.txt                            # Part 4 dependencies, including PyTorch.
-├── requirements-part4-lock.txt                       # Exact versions used for the neural-network run.
+├── requirements-part4-lock.txt                       # Verified dependency versions for the full Part 5 run.
+├── demo.py                                           # Part 5 entry point for daily replay, holdout and full reproduction.
+├── demo_template.html                                # Offline detector viewer populated with one day's predictions.
+├── part5_replay.py                                   # Runs final checkpoints on known sites and builds daily views.
+├── part5_pipeline.py                                 # Rebuilds the joined data, benchmarks, EDA and neural networks.
+├── part5_checks.py                                   # Compares regenerated results with the reference tables.
+├── test_part5_demo.py                                # Checks lookback, CLI safeguards and the real one-day run.
+├── test_part5_checks.py                              # Checks tolerance, model identity, row counts and selection.
+├── models/
+│   └── ann_*.pt                                      # Four bundled final Part 4 checkpoints for inference.
+├── runs/                                             # Generated locally by demo.py, excluded from version control.
 ├── download_judu_traffic.py                          # Downloads and validates monthly JUDU traffic records.
-├── download_weather.py                               # Downloads hourly Vilnius weather and handles local time.
+├── download_weather.py                               # Prepares archived or newly downloaded hourly Vilnius weather.
 ├── prepare_part2_data.py                             # Cleans traffic, joins weather and creates quality summaries.
 ├── benchmark_part2.py                                # Runs chronological baseline and Ridge models.
 ├── part3_analysis.py                                 # Runs Part 3 EDA, quality sensitivity and feature extraction.
@@ -79,11 +89,16 @@ vu-data-analysis/
     └── benchmark_run.json                            # Train/test periods and model configuration.
 ```
 
-The source tree contains the Parts 1-4 data, code and
+The source tree contains the Parts 1-5 data, code and
 reproducibility material. Report documents and their private generation files,
 local virtual environments, caches, temporary renders and superseded datasets
 are excluded.
 
-Part 4's CSV/JSON evidence is retained for inspection. Its model binaries,
-row-level predictions and PNG figures are generated locally by `part4_model.py`;
-the entries above describe both retained and reproducible generated files.
+Part 4's CSV/JSON evidence is retained for inspection. The four final weights
+and fitted encoders are also available as checkpoints in the top-level `models/`
+directory. The nested Part 4 model directories, predictions and plots above
+are generated during training. `python demo.py --reproduce` creates the
+corresponding `data/`, `reports/` and `results/` directories under
+`runs/reproduction/`. The standalone ZIP omits the redundant unpacked JUDU
+CSVs and generated monthly Part 3 feature tables. Both are recoverable from
+the included raw archive and code.

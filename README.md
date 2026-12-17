@@ -1,12 +1,110 @@
 # Vilnius road traffic and weather
 
-This repository contains Parts 1-4 of a Vilnius University Data Analysis
-project. It documents dataset selection and quality analysis, then implements
-the data-collection, processing, benchmark and neural-network workflow. The research
-subject is Vilnius **road traffic**, with weather used as contemporaneous
-predictive information.
+Does knowing the weather improve hourly traffic predictions in Vilnius once we
+know the detector and time of week? This Vilnius University Data Analysis
+project follows the question from dataset selection through a working model
+demo (Parts 1-5). Each JUDU count measures vehicle passages at one detector
+during one hour. A vehicle can cross several detectors, so adding the counts
+would overstate the number of distinct vehicles.
 
-See [`FILE_TREE.md`](FILE_TREE.md) for an annotated inventory of the project files.
+**Result.** In the July-September 2026 test period, the neural network with
+time, detector and recent counts achieved a mean absolute error (MAE) of
+**30.20 passages per detector-hour**. Adding weather increased it to **31.07**.
+[All nine test results](#recorded-results) use the same 1,775,683 observations.
+
+## Part 5 quick start
+
+If you have the project ZIP, extract it, open the folder containing `demo.py`
+and skip the clone step. For a Git checkout of [the project](https://github.com/LukasFrm/vu-data-analysis),
+use the following commands and check that your version includes `demo.py`.
+
+```bash
+git clone https://github.com/LukasFrm/vu-data-analysis.git
+cd vu-data-analysis
+```
+
+From that directory, create a fresh environment. The commands below use
+macOS/Linux and the tested Python 3.14.8 environment. The Part 4 lock file
+includes the dependencies for **all five parts**.
+
+```bash
+python3.14 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-part4-lock.txt
+python demo.py
+```
+
+In Windows PowerShell, use `py -3.14 -m venv .venv` and
+`.\.venv\Scripts\Activate.ps1` for the first two commands. If the exact wheels
+are unavailable for your platform, try `python -m pip install -r requirements.txt`
+in a new environment. The unpinned versions may give different results. After
+installation all three modes work offline on CPU. No API key, GPU or separate
+training step is needed for the two replay modes.
+
+### Explore a day
+
+Open **`runs/2026-07-01/demo.html`** in a browser. Select a street or detector
+ID and switch between the four fitted networks. The chart and hourly table
+show that detector. The score table covers the entire day at all
+eligible sites. Gaps mark hours without an eligible reading. The viewer embeds its data and
+needs no server.
+
+- The first day has **11,814 detector-hours at 663 sites**. The history
+  network's MAE is **43.25** for that day. Its full-quarter MAE is **30.20**.
+- At detector **1**, 08:00, the observed count is **1,282**. The history model
+  predicts **1,015.24** using earlier counts of **859**, **999** and **174**
+  from 1, 24 and 168 hours before. Inspect `predictions.csv` in the same folder
+  for those lags, rainfall, observations and all four predictions.
+- To see how the plot handles missing hours, run
+  `python demo.py --date 2026-08-27`. Choose any day from 1 July through
+  30 September 2026. Each date gets its own directory.
+
+### Check the full experiment
+
+| Command | What it does | Default output |
+|---|---|---|
+| `python demo.py` | Read the joined data with seven days of lookback and score 1 July with the four included checkpoints | `runs/2026-07-01/` with HTML and CSV files |
+| `python demo.py --holdout` | Recompute four networks' predictions for the quarter and check row counts, MAE, RMSE and R² | `runs/holdout/metrics.csv` and `predictions.parquet` |
+| `python demo.py --reproduce` | Rebuild from the archived JUDU ZIP and weather JSON, rerun Parts 2-4 and check results | `runs/reproduction/` with data, reports, analysis, trained models and predictions |
+| `python -m unittest discover -v` | Test features, chronological splitting, training, checkpoint replay, the demo and result comparisons | Terminal |
+
+Both replays took under 10 seconds on the tested Mac after installation.
+Allow about 10 minutes on a similar CPU for full retraining. The full run uses seed 42, four CPU threads
+and a batch size of 8,192. It builds its own joined table and trains fresh
+networks without reading the bundled model weights. Existing reference data
+and results remain untouched.
+
+Replay modes refresh their default outputs. For a second full run use
+`python demo.py --reproduce --output runs/second`. Any explicit output must
+be empty or new. Run `python demo.py --help` for the available options.
+
+### What gets verified
+
+The full command finishes with `Reproduction checks passed` after comparing
+the following files with the reference results. A mismatch raises an error and
+keeps the outputs for inspection. Counts, labels, selected model and epoch
+numbers must match exactly. Floating-point comparisons use absolute and
+relative tolerances of `1e-5`. Elapsed times and file encoding can vary.
+Different CPUs or package versions may change optimization and the selected
+epoch. For a failed comparison, check the versions and split counts in the
+new `results/part4/run.json` first.
+
+| Evidence inside the run directory | Check |
+|---|---|
+| `reports/coverage_report.csv`, `reports/benchmark_metrics.csv` | 7,008,072 source records, 7,008,069 merged rows and four benchmark scores |
+| `results/part3/analysis_run.json`, `rain_comparison_summary.csv`, `weather_pca_variance.csv` | 323 consistently reporting sites, matched rain comparisons and explained variance |
+| `results/part4/metrics.csv`, `validation_selection.json`, `weather_ablation.csv` | Nine validation and test scores, four selected epochs, the selected network and paired weather differences |
+
+The training curves, residual plots and monthly comparisons are in the new
+`results/part4/` directory. The fitted networks in `models/` at the project
+root are copies of the final Part 4 checkpoints. Each carries its own fitted
+encoder and target scale. The demo retains eligible rows at training-known
+sites and forms lag features **before** trimming the requested time window.
+Earlier observed test counts can inform later predictions. Historical weather
+comes from the target hour, so this is a retrospective replay.
+
+See [the annotated file tree](FILE_TREE.md) for code and evidence locations.
+The remaining sections describe the data, methods and individual stage commands.
 
 ## Data period
 
@@ -81,25 +179,22 @@ a new predictive model or overwrite Part 2 results. Its feature tables retain al
 rows with explicit quality flags. Test-period lags assume a rolling prediction
 setup with earlier actual counts available, not a fixed-origin quarter forecast.
 
-## Run
+## Part 2 processing and benchmarks
 
-Run these commands from the `vu-data-analysis/` source folder:
-
-The checked environment uses Python 3.14.8; `requirements-lock.txt` captures its
-exact installed versions. Use `pip install -r requirements-lock.txt` for that
-environment, or the general dependency list below for a compatible interpreter.
+For a standalone rebuild in the project directory, use the activated environment
+above. These individual commands replace the joined table and benchmark reports.
+The Part 5 full run instead places them in its own directory.
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python download_weather.py
+python download_weather.py --offline
 python prepare_part2_data.py
 python benchmark_part2.py
 ```
 
-The validated JUDU archive is already included. To reacquire it, run
-`python download_judu_traffic.py --force` before the preparation step.
+The validated JUDU archive and original weather response are included.
+To request new source data, run `python download_judu_traffic.py --force` and
+omit `--offline` when running `download_weather.py`. Live sources may change.
+The older `requirements-lock.txt` records the environment for Parts 1-3.
 
 Generated outputs:
 
@@ -153,6 +248,16 @@ each detector experienced independent weather. The bootstrap holds matching
 fixed and has few month blocks, so its ranges are approximate descriptive
 sensitivity measures. Holidays, events, roadworks and other weather remain
 uncontrolled. Source outages remain unexplained.
+
+The first two principal components explain 52.06% of the variance in the
+eight standardized weather variables. The first loads most strongly on
+precipitation and rain. The second contrasts warmer hours with greater snow
+depth. Six components capture 96.93% of the variance. The networks use the
+original weather fields to keep the input comparison interpretable.
+For the original eligible cohort, 94,076 matched groups give a mean rainy
+minus dry difference of 0.32 passages per detector-hour. The month-block
+range spans -10.33 to 10.62, so the direction is uncertain.
+
 ### Feature definitions and availability
 
 | Feature family | Definition / intended use |
@@ -261,7 +366,7 @@ with history, weather raised holdout MAE by **0.87**. The rainy comparison spans
 
 ### Reproduce training and evaluation
 
-Use a separate environment to preserve the earlier parts' dependency versions.
+Skip environment creation if you already completed the Part 5 quick start.
 The Part 4 lock file records the checked Python 3.14.8 environment with PyTorch
 2.15.0. From the source folder:
 
@@ -278,16 +383,7 @@ Open-Meteo JSON, then merge it with the bundled JUDU archive. Both steps run
 offline.
 
 ```bash
-python - <<'PY'
-import json
-
-from download_weather import OUTPUT_PATH, RAW_JSON_PATH, prepare_weather
-
-payload = json.loads(RAW_JSON_PATH.read_text(encoding="utf-8"))
-weather = prepare_weather(payload)
-OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-weather.to_parquet(OUTPUT_PATH, index=False, compression="zstd")
-PY
+python download_weather.py --offline
 python prepare_part2_data.py
 ```
 
@@ -306,8 +402,8 @@ are not comparable to the full-data evaluation.
 The output includes metrics and epoch histories, split and environment metadata,
 feature definitions, validation choices, final and validation checkpoints,
 holdout predictions, monthly/weather comparisons and four diagnostic figures.
-The compact CSV/JSON evidence is retained with the code; large predictions,
-model binaries and figures can be regenerated by the same command.
+The repository includes compact CSV/JSON evidence and final checkpoints.
+Training regenerates the predictions, figures and both sets of checkpoints.
 
 ### Use a saved model
 

@@ -5,3 +5,5 @@ __pycache__/
 data/processed/judu_traffic_hourly.parquet
 data/processed/vilnius_weather_hourly.parquet
 tmp/
+runs/
+.venv-part4/

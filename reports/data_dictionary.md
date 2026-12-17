@@ -31,7 +31,7 @@ The final modelling table is `data/processed/judu_traffic_weather_hourly.parquet
 | `hour` | int8 | Local hour, 0-23 | Derived |
 | `weekday` | int8 | Monday=0 through Sunday=6 | Derived |
 | `month` | int8 | Calendar month, 1-12 | Derived |
-| `time_slot` | int16 | Weekday-hour category, `weekday * 24 + hour` | Derived |
+| `time_slot` | int16 | Part 2 categorical ID. For `s = weekday * 24 + hour`, stored as `s` below 128 and `s - 256` otherwise. Use `time_slot % 256` for the 0-167 index used in Parts 3-4. | Derived |
 | `is_mapped_road_point` | boolean | True for a point with a road label that is not marked as button-related data | Quality flag |
 | `count_plausible` | boolean | True when `vehicle_count <= 10,000` | Quality flag |
 | `model_eligible` | boolean | Mapped road point, plausible count and matched weather | Quality flag |

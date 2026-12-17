@@ -100,7 +100,7 @@ def rain_comparison(frame: pd.DataFrame, subset: str) -> tuple[pd.DataFrame, dic
         ["measurementpoint", "timestamp_local", "vehicle_count", "rain"],
     ].copy()
     valid["month"] = valid.timestamp_local.dt.to_period("M").astype(str)
-    valid["weekday_hour"] = valid.timestamp_local.dt.dayofweek * 24 + valid.timestamp_local.dt.hour
+    valid["weekday_hour"] = valid.timestamp_local.dt.day_of_week * 24 + valid.timestamp_local.dt.hour
     valid["rainy"] = valid.rain.gt(0)
     strata = ["measurementpoint", "month", "weekday_hour"]
     groups = valid.groupby(strata + ["rainy"], observed=True).vehicle_count.agg(["mean", "size"])
@@ -140,7 +140,7 @@ def feature_frame(data: pd.DataFrame, stable: set[int]) -> pd.DataFrame:
     frame = data[["measurementpoint", "timestamp_local", "vehicle_count", *WEATHER]].copy()
     stamp = frame.timestamp_local
     hour = stamp.dt.hour
-    weekday = stamp.dt.dayofweek
+    weekday = stamp.dt.day_of_week
     frame["weekday_hour"] = (weekday * 24 + hour).astype("int16")
     frame["is_weekend"] = weekday.ge(5)
     frame["is_morning_peak"] = weekday.lt(5) & hour.between(7, 9)
@@ -149,8 +149,8 @@ def feature_frame(data: pd.DataFrame, stable: set[int]) -> pd.DataFrame:
     frame["hour_cos"] = np.cos(2 * np.pi * hour / 24).astype("float32")
     frame["weekday_sin"] = np.sin(2 * np.pi * weekday / 7).astype("float32")
     frame["weekday_cos"] = np.cos(2 * np.pi * weekday / 7).astype("float32")
-    frame["annual_sin"] = np.sin(2 * np.pi * (stamp.dt.dayofyear - 1) / 365.2425).astype("float32")
-    frame["annual_cos"] = np.cos(2 * np.pi * (stamp.dt.dayofyear - 1) / 365.2425).astype("float32")
+    frame["annual_sin"] = np.sin(2 * np.pi * (stamp.dt.day_of_year - 1) / 365.2425).astype("float32")
+    frame["annual_cos"] = np.cos(2 * np.pi * (stamp.dt.day_of_year - 1) / 365.2425).astype("float32")
     frame["is_rain"] = frame.rain.gt(0).where(frame.rain.notna()).astype("boolean")
     frame["is_snow"] = (frame.snowfall.gt(0) | frame.snow_depth.gt(0)).where(
         frame.snowfall.notna() & frame.snow_depth.notna(),
@@ -255,11 +255,11 @@ def run(input_path: Path, output: Path, features: Path, threshold: float, skip_f
     ax.set(xlabel="Vehicle passages per detector-hour", ylabel="Cumulative fraction",
            title="Training count distribution: ECDF at 1,001 quantiles")
     save_plot(output / "target_ecdf.png")
-    profile = analysis.assign(weekday=analysis.timestamp_local.dt.dayofweek).groupby(["weekday", "hour"]).vehicle_count.agg(["mean", "median", "size"])
+    profile = analysis.assign(weekday=analysis.timestamp_local.dt.day_of_week).groupby(["weekday", "hour"]).vehicle_count.agg(["mean", "median", "size"])
     profile.to_csv(output / "weekday_hour_profile.csv")
     fig, ax = plt.subplots()
     for days, label in [([0,1,2,3,4], "Weekdays"), ([5,6], "Weekends")]:
-        subset = analysis[analysis.timestamp_local.dt.dayofweek.isin(days)]
+        subset = analysis[analysis.timestamp_local.dt.day_of_week.isin(days)]
         ax.plot(subset.groupby("hour").vehicle_count.mean(), label=label)
     ax.set(xlabel="Local clock hour", ylabel="Mean passages per detector-hour", title="Training traffic profile (available observations)")
     ax.legend()

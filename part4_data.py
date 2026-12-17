@@ -60,20 +60,29 @@ def _validate_time_keys(frame: pd.DataFrame) -> None:
         raise ValueError("Duplicate detector-hour keys in merged input")
 
 
-def load_data(path: str | Path) -> pd.DataFrame:
-    """Read all source rows and build deterministic features and exact-time lags.
+def load_data(
+    path: str | Path, *, start: pd.Timestamp | None = None, end: pd.Timestamp | None = None,
+) -> pd.DataFrame:
+    """Build deterministic features and exact-time lags for [start, end).
 
     The returned table retains source eligibility and original counts, sorted by
-    detector and local time. No cohort, date or eligibility filtering is applied
-    to its rows. Raw lag columns are retained for persistence diagnostics; only
-    their log1p versions are inputs to the encoder.
+    detector and local time. Omitting both bounds reads the full dataset.
+    No cohort or eligibility filter is applied to the returned rows. Raw lag
+    columns support persistence diagnostics. Only their log1p versions enter
+    the encoder.
     """
-    frame = pd.read_parquet(path, columns=INPUT_COLUMNS)
+    # Include the longest lookback even when replaying only one day.
+    filters = []
+    if start is not None:
+        filters.append(("timestamp_local", ">=", start - pd.Timedelta(hours=max(LAG_HOURS))))
+    if end is not None:
+        filters.append(("timestamp_local", "<", end))
+    frame = pd.read_parquet(path, columns=INPUT_COLUMNS, filters=filters or None)
     _validate_time_keys(frame)
     frame = frame.sort_values(["measurementpoint", "timestamp_local"]).reset_index(drop=True)
     stamp = frame["timestamp_local"]
     hour = stamp.dt.hour.to_numpy(dtype=np.int8)
-    weekday = stamp.dt.dayofweek.to_numpy(dtype=np.int8)
+    weekday = stamp.dt.day_of_week.to_numpy(dtype=np.int8)
     frame["hour"] = hour
     frame["weekday"] = weekday
     frame["month"] = stamp.dt.month.to_numpy(dtype=np.int8)
@@ -85,7 +94,7 @@ def load_data(path: str | Path) -> pd.DataFrame:
     for name, value, period in [
         ("hour", hour, 24),
         ("weekday", weekday, 7),
-        ("annual", stamp.dt.dayofyear.to_numpy() - 1, 365.2425),
+        ("annual", stamp.dt.day_of_year.to_numpy() - 1, 365.2425),
     ]:
         angle = 2 * np.pi * value / period
         frame[f"{name}_sin"] = np.sin(angle).astype(np.float32)
@@ -119,6 +128,8 @@ def load_data(path: str | Path) -> pd.DataFrame:
         lag = lookup.reindex(keys).to_numpy(dtype=np.float32, na_value=np.nan)
         frame[raw] = lag
         frame[logged] = np.log1p(lag).astype(np.float32)
+    if start is not None:
+        frame = frame.loc[stamp >= start].reset_index(drop=True)
     return frame
 
 

@@ -225,9 +225,7 @@ def prepare_month(
     )
 
 
-def write_traffic_parquet() -> (
-    dict
-):
+def write_traffic_parquet(traffic_path: Path = TRAFFIC_PATH) -> dict:
     if not RAW_ARCHIVE.exists():
         raise FileNotFoundError(
             f"Missing JUDU archive: {RAW_ARCHIVE}"
@@ -299,11 +297,11 @@ def write_traffic_parquet() -> (
                 if (
                     parquet_writer is None
                 ):
-                    TRAFFIC_PATH.parent.mkdir(
+                    traffic_path.parent.mkdir(
                         parents=True, exist_ok=True
                     )
                     parquet_writer = pq.ParquetWriter(
-                        TRAFFIC_PATH,
+                        traffic_path,
                         table.schema,
                         compression="zstd",
                         use_dictionary=True,
@@ -344,17 +342,23 @@ def write_traffic_parquet() -> (
 
 def merge_weather(
     traffic_summary: dict,
+    *,
+    traffic_path: Path = TRAFFIC_PATH,
+    weather_path: Path = WEATHER_PATH,
+    merged_path: Path = MERGED_PATH,
+    coverage_path: Path = COVERAGE_PATH,
+    coverage_month_path: Path = COVERAGE_MONTH_PATH,
 ) -> dict:
-    if not WEATHER_PATH.exists():
+    if not weather_path.exists():
         raise FileNotFoundError(
-            f"Missing weather file: {WEATHER_PATH}. Run download_weather.py first."
+            f"Missing weather file: {weather_path}. Run download_weather.py first."
         )
 
     print(
         "Reading prepared traffic and weather..."
     )
-    traffic = pd.read_parquet(TRAFFIC_PATH)
-    weather = pd.read_parquet(WEATHER_PATH)
+    traffic = pd.read_parquet(traffic_path)
+    weather = pd.read_parquet(weather_path)
 
     if traffic.duplicated(
         ["measurementpoint", "timestamp_local"]
@@ -380,15 +384,16 @@ def merge_weather(
     merged["hour"] = merged["timestamp_local"].dt.hour.astype(
         "int8"
     )
-    merged["weekday"] = merged["timestamp_local"].dt.dayofweek.astype(
+    merged["weekday"] = merged["timestamp_local"].dt.day_of_week.astype(
         "int8"
     )
     merged["month"] = merged["timestamp_local"].dt.month.astype(
         "int8"
     )
-    merged["time_slot"] = (merged["weekday"] * 24 + merged["hour"]).astype(
-        "int16"
-    )
+    # Reproduce the original signed category IDs explicitly. Reordering the
+    # one-hot columns changes rounding in the iterative Part 2 Ridge solver.
+    slot = merged["weekday"].astype("int16") * 24 + merged["hour"]
+    merged["time_slot"] = slot.where(slot < 128, slot - 256)
 
     weather_columns = [
         "temperature_2m",
@@ -463,12 +468,13 @@ def merge_weather(
     ].astype(
         "int64"
     )
+    coverage_month_path.parent.mkdir(parents=True, exist_ok=True)
     coverage_by_month.to_csv(
-        COVERAGE_MONTH_PATH, index=False
+        coverage_month_path, index=False
     )
 
     merged.to_parquet(
-        MERGED_PATH, index=False, compression="zstd"
+        merged_path, index=False, compression="zstd"
     )
 
     summary = {
@@ -533,11 +539,11 @@ def merge_weather(
         ),
     }
 
-    COVERAGE_PATH.parent.mkdir(
+    coverage_path.parent.mkdir(
         parents=True, exist_ok=True
     )
     pd.DataFrame([summary]).to_csv(
-        COVERAGE_PATH, index=False
+        coverage_path, index=False
     )
     return summary
 

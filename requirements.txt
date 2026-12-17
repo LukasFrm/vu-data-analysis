@@ -4,3 +4,5 @@ pyarrow
 tqdm
 scikit-learn
 matplotlib
+torch
+tzdata

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vilnius road traffic | Data Analysis, Part 5</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; color:#18324a; font:15px/1.5 system-ui,sans-serif; font-variant-numeric:tabular-nums }
+main { width:min(1200px,93%); margin:30px auto }
+header, .row, .legend { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 18px }
+header { border-top:4px solid #18324a; padding-top:16px }
+.kicker { font-size:12px; text-transform:uppercase; letter-spacing:.12em; font-weight:700; color:#26635e }
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(29px,4vw,42px); letter-spacing:-.04em; line-height:1.28 }
+h2 { font-size:21px; letter-spacing:-.02em }
+time { font-weight:600; font-size:18px }
+.controls { display:grid; grid-template-columns:160px minmax(0,1fr) 260px; gap:14px; margin:23px 0 26px; padding:16px 0; border-block:1px solid #cbd6df }
+label,summary { font-size:14px; font-weight:600 }
+input,select { color:inherit; width:100%; min-width:0; margin-top:5px; background:white; padding:0 10px; height:40px; font:400 15px system-ui,sans-serif; border:1px solid #91a5b5; border-radius:4px }
+select,summary { cursor:pointer }
+:focus-visible { outline:3px solid #328785; outline-offset:2px }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:36px }
+.legend { justify-content:flex-start; margin:10px 0 4px; font-size:13px }
+.legend span::before { content:""; display:inline-block; width:24px; margin-right:6px; vertical-align:middle; border-top:3px solid #18324a }
+.legend .estimate::before { border-top:3px dashed #bb4c13 }
+.legend .rain::before { width:12px; border-top:10px solid #4d91b5 }
+svg { display:block; width:100%; color:#455e71; font-size:12px }
+svg rect.hit:hover { fill:#18324a; fill-opacity:.06 }
+aside { border-left:1px solid #d8e1e7; padding-left:24px }
+p,footer,.muted { font-size:14px; color:#465f72 }
+table { width:100%; border-collapse:collapse; font-size:14px; margin:14px 0 }
+th,td { text-align:right; padding:9px 5px; border-bottom:1px solid #dae2e8 }
+th:first-child,td:first-child { text-align:left }
+thead { font-size:12px; color:#465f72 }
+.active { background:#e2f2ef; font-weight:700; color:#104f49 }
+details { margin-top:6px; overflow-x:auto }
+summary { color:#175e67 }
+footer { margin-top:24px; border-top:1px solid #cbd6df; padding:16px 0 }
+footer strong { color:#18324a }
+@media(max-width:980px) {
+  .layout { grid-template-columns:100%; gap:22px }
+  aside { border:0; padding:16px 0 0; border-top:1px solid #cbd6df }
+  .controls { grid-template-columns:120px minmax(0,1fr) 210px }
+}
+@media(max-width:660px) {
+  main { margin:14px auto }
+  .controls { grid-template-columns:100%; gap:8px; margin:14px 0 }
+  input,select { font-size:16px }
+  th,td { padding:8px 3px; font-size:13px }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><div class="kicker">Vilnius University · Data Analysis · Part 5</div><h1>Vilnius road traffic</h1></div>
+  <time id="day"></time>
+</header>
+<noscript>Enable JavaScript to view the chart or open predictions.csv to see the hourly counts.</noscript>
+<div class="controls">
+  <label>Find a detector<input type="search" id="search" placeholder="ID or street"></label>
+  <label>Measurement point<select id="site"></select></label>
+  <label>Neural network<select id="network"></select></label>
+</div>
+<div class="layout">
+  <section id="panel" aria-label="Selected measurement point">
+    <div class="row"><h2 id="heading"></h2><span class="muted" id="stats" aria-live="polite"></span></div>
+    <div class="legend"><span>Observed</span><span class="estimate">Predicted</span><span class="rain">Rainfall</span></div>
+    <svg id="chart" role="img" aria-label="Hourly vehicle counts and rainfall. Exact values are in the table below."></svg>
+    <details><summary>View hourly values</summary>
+      <table><thead><tr><th>Hour</th><th>Observed</th><th>Predicted</th><th>Absolute error</th><th>Rain (mm)</th></tr></thead><tbody id="hours"></tbody></table>
+      <p>Gaps indicate hours without an eligible detector reading. Rainfall is shown for the same hours.</p>
+    </details>
+  </section>
+  <p id="empty" role="status" hidden>No matching detector. Try another ID or street name.</p>
+  <aside>
+    <h2>All detectors for this day</h2>
+    <p id="scope"></p>
+    <table aria-label="Day-wide network scores">
+      <thead><tr><th>Network</th><th>MAE</th><th>RMSE</th><th>R²</th></tr></thead>
+      <tbody id="scores"></tbody>
+    </table>
+    <p>All four networks use time and detector ID. The highlighted row follows your network selection. Changing the detector only changes the chart and its hourly values.</p><br>
+    <p>Mean absolute error (MAE) and root mean squared error (RMSE) measure error in passages per detector-hour. Lower is better. R² measures goodness of fit. A value of 1 means a perfect fit.</p>
+  </aside>
+</div>
+<footer><strong>Historical replay in Vilnius local time.</strong> History uses earlier counts from the same detector at 1, 24 and 168 hours when available. Weather comes from the same Open-Meteo grid location for all detectors during the target hour. The scores cover eligible observations at sites seen in training.</footer>
+</main>
+<script type="application/json" id="data">__DEMO_DATA__</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const {date,rows,metrics,sites} = JSON.parse(byId("data").textContent);
+const site = byId("site"), network = byId("network"), chart = byId("chart");
+const names = ["Time + site", "With weather", "With history", "With weather + history"];
+const fmt = (v, places=2) => v == null ? "–" : v.toFixed(places);
+const hour = h => String(h).padStart(2,"0") + ":00";
+byId("day").dateTime = date;
+byId("day").textContent = new Date(date+"T12:00:00").toLocaleDateString("en-GB",{dateStyle:"long"});
+byId("scope").textContent = sites.length.toLocaleString("en-GB")+" sites · "+rows.toLocaleString("en-GB")+" detector-hours";
+names.forEach((name,i) => network.add(new Option(name,i)));
+network.value = "2";
+
+function row(body, values) {
+  const tr = byId(body).insertRow();
+  for (const value of values) tr.insertCell().textContent = value;
+  return tr;
+}
+function draw(values, column) {
+  const width = Math.max(265, chart.clientWidth), left = 46, step = (width-left-6)/24;
+  const x = h => left+(h+.5)*step;
+  const maxCount = Math.max(4,...values.map(v => Math.max(v[1],v[column])));
+  const unit = 10**Math.floor(Math.log10(maxCount/4));
+  const tick = Math.ceil(maxCount/4/unit)*unit;
+  const y = count => 217-count*45/tick;
+  const rainMax = Math.max(1,...values.map(v => Math.ceil(v[6] || 0)));
+  chart.setAttribute("viewBox","0 0 "+width+" 351");
+  chart.replaceChildren();
+  function add(tag,attrs,text,parent=chart) {
+    const node = document.createElementNS("http://www.w3.org/2000/svg",tag);
+    for(const [key,value] of Object.entries(attrs)) node.setAttribute(key,value);
+    if(text != null) node.textContent = text;
+    parent.append(node);
+    return node;
+  }
+  function guide(py, value) {
+    add("line",{x1:left,x2:width-6,y1:py,y2:py,stroke:"#d8e1e7"});
+    add("text",{x:left-7,y:py+4,"text-anchor":"end",fill:"currentColor"},value);
+  }
+  add("text",{x:left,y:17,fill:"currentColor"},"Vehicle passages per hour");
+  for(let n=0;n<=4;n++) guide(y(n*tick), n*tick);
+  add("text",{x:left,y:243,fill:"currentColor"},"Rainfall (mm)");
+  guide(259,rainMax);
+  guide(305,0);
+  for(let h=0;h<24;h+=width<470 ? 4 : 3)
+    add("text",{x:x(h),y:323,"text-anchor":"middle",fill:"currentColor"},hour(h));
+  add("text",{x:x(11.5),y:345,"text-anchor":"middle",fill:"currentColor"},"Vilnius local time");
+  for(const [index,color,dash] of [[1,"#18324a","none"],[column,"#bb4c13","6 4"]]) {
+    // Restart the line after each missing hour. Keep isolated observations visible.
+    const path = values.map((v,i) => (i && v[0]===values[i-1][0]+1 ? "L" : "M")+x(v[0])+" "+y(v[index])).join(" ");
+    add("path",{d:path,stroke:color,"stroke-width":2.4,"stroke-dasharray":dash,fill:"none"});
+    for(const v of values) add("circle",{cx:x(v[0]),cy:y(v[index]),r:2.7,fill:color});
+  }
+  for(const v of values) {
+    const height = 46*(v[6] || 0)/rainMax;
+    add("rect",{x:x(v[0])-step*.32,y:305-height,width:step*.64,height,fill:"#4d91b5"});
+    const hit = add("rect",{class:"hit",x:x(v[0])-step/2,y:28,width:step,height:278,fill:"transparent"});
+    add("title",{},hour(v[0])+" · Observed "+v[1]+" · Predicted "+fmt(v[column])+" · Rain "+fmt(v[6],1)+" mm",hit);
+  }
+}
+function render() {
+  const selected = Number(network.value), column = selected+2;
+  byId("scores").replaceChildren();
+  metrics.forEach((m,i) => {
+    const tr = row("scores",[names[i],fmt(m.mae),fmt(m.rmse),fmt(m.r2,3)]);
+    tr.classList.toggle("active",i===selected);
+  });
+  const point = sites.find(s => String(s.id)===site.value);
+  byId("panel").hidden = !point;
+  byId("empty").hidden = !!point;
+  if (!point) return;
+  const {id,values} = point;
+  byId("heading").textContent = "Detector "+id;
+  byId("hours").replaceChildren();
+  let sum = 0;
+  for (const v of values) {
+    const error = Math.abs(v[1]-v[column]);
+    sum += error;
+    row("hours",[hour(v[0]),v[1],fmt(v[column]),fmt(error),fmt(v[6],1)]);
+  }
+  byId("stats").textContent = values.length+" of 24 hours · MAE "+fmt(sum/values.length);
+  draw(values,column);
+}
+function filterSites() {
+  const query = byId("search").value.trim().toLowerCase();
+  const matches = sites.filter(s => (s.id+" "+s.label).toLowerCase().includes(query));
+  const preferred = matches.find(s => String(s.id)===query) || matches.find(s => s.values.length===24) || matches[0];
+  site.replaceChildren(...matches.map(s => new Option(s.id+" · "+s.label,s.id)));
+  site.disabled = !preferred;
+  site.value = preferred ? preferred.id : "";
+  render();
+}
+byId("search").addEventListener("input",filterSites);
+site.addEventListener("change",render);
+network.addEventListener("change",render);
+window.addEventListener("resize",render);
+filterSites();
+</script>
+</body>
+</html>
